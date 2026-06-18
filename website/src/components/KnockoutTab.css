@@ -1,0 +1,273 @@
+.knockout-tab {
+  animation: fadeIn 0.3s ease;
+}
+
+.bracket-container {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+  min-height: 600px;
+}
+
+.bracket-round {
+  flex-shrink: 0;
+  min-width: 200px;
+}
+
+.round-title {
+  text-align: center;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-gold);
+}
+
+.round-matches {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Bracket Match Styles */
+.bracket-match {
+  background: var(--color-card);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+}
+
+.bracket-match:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+
+.bracket-match.completed {
+  border-left: 3px solid var(--color-gold);
+}
+
+.bracket-match.placeholder {
+  opacity: 0.6;
+}
+
+.bracket-team {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.bracket-team:last-child {
+  border-bottom: none;
+}
+
+.bracket-team.winner {
+  background: rgba(139, 0, 0, 0.2);
+}
+
+.bracket-team.winner .team-name {
+  font-weight: 700;
+  color: var(--color-gold);
+}
+
+.bracket-team .team-name {
+  font-size: 0.8rem;
+  color: var(--color-text);
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bracket-team .team-score {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-gold);
+  min-width: 20px;
+  text-align: center;
+}
+
+.bracket-team .team-elo {
+  font-size: 0.65rem;
+  color: var(--color-text-muted);
+  margin-left: 0.5rem;
+}
+
+/* Probability Tooltip */
+.probability-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 0.5rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1rem;
+  min-width: 200px;
+  z-index: 100;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  animation: tooltipFade 0.2s ease;
+}
+
+@keyframes tooltipFade {
+  from { opacity: 0; transform: translateX(-50%) translateY(-5px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.probability-tooltip::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 8px solid transparent;
+  border-bottom-color: var(--color-border);
+}
+
+.tooltip-header {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.tooltip-probs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.prob-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prob-team {
+  font-size: 0.85rem;
+  color: var(--color-text);
+}
+
+.prob-value {
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.prob-value.home {
+  background: rgba(139, 0, 0, 0.3);
+  color: var(--color-home);
+}
+
+.prob-value.draw {
+  background: rgba(100, 100, 100, 0.3);
+  color: var(--color-text-muted);
+}
+
+.prob-value.away {
+  background: rgba(30, 144, 255, 0.3);
+  color: var(--color-away);
+}
+
+.tooltip-venue {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+/* Finals Section */
+.finals-matches {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.bronze-final,
+.grand-final {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.final-label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.grand-final .final-label {
+  font-size: 1rem;
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+.grand-final .bracket-match {
+  border: 2px solid var(--color-gold);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+/* Round-specific spacing */
+.round-32 .round-matches {
+  gap: 0.5rem;
+}
+
+.round-16 .round-matches {
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.quarters .round-matches {
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.semis .round-matches {
+  gap: 4rem;
+  margin-top: 8rem;
+}
+
+.finals .round-matches {
+  margin-top: 6rem;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .bracket-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .bracket-round {
+    flex-basis: 45%;
+    margin-bottom: 2rem;
+  }
+
+  .round-16 .round-matches,
+  .quarters .round-matches,
+  .semis .round-matches,
+  .finals .round-matches {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .bracket-round {
+    flex-basis: 100%;
+  }
+}
+

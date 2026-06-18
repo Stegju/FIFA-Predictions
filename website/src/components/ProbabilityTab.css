@@ -1,0 +1,94 @@
+.probability-tab {
+  animation: fadeIn 0.3s ease;
+}
+
+.btn-refresh {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--color-surface);
+  color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-refresh:hover:not(:disabled) {
+  background: var(--color-gold);
+  color: var(--color-bg);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.team-prob-card {
+  background: var(--color-card);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  gap: 1rem;
+  border: 1px solid var(--color-border);
+}
+
+.team-rank {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-gold);
+  opacity: 0.5;
+  min-width: 40px;
+}
+
+.team-info {
+  flex: 1;
+}
+
+.team-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.prob-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.prob-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.prob-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.bar-bg {
+  height: 6px;
+  background: var(--color-surface);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease-out;
+}
+
+.bar-fill.win { background: var(--color-gold); }
+.bar-fill.final { background: var(--color-home); }
+.bar-fill.semis { background: var(--color-away); }
+

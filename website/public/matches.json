@@ -1,0 +1,470 @@
+[
+    {
+    "category": "Qualifiers",
+    "sub_category": "Inter-confederation Play-offs",
+    "matches": [
+    {
+    "match_id": "ICP_SF_1",
+    "date": "2026-03-26",
+    "home_team": "New Caledonia",
+    "away_team": "Jamaica",
+    "venue": "Estadio Akron, Guadalajara",
+    "notes": "Semi-final Path 1"
+    },
+    {
+    "match_id": "ICP_SF_2",
+    "date": "2026-03-26",
+    "home_team": "Bolivia",
+    "away_team": "Suriname",
+    "venue": "Estadio BBVA, Monterrey",
+    "notes": "Semi-final Path 2"
+    },
+    {
+    "match_id": "ICP_F_1",
+    "date": "2026-03-31",
+    "home_team": "DR Congo",
+    "away_team": "Winner of ICP_SF_1",
+    "venue": "Estadio Akron, Guadalajara",
+    "notes": "Final Path 1 (Winner qualifies for WC Group K)"
+    },
+    {
+    "match_id": "ICP_F_2",
+    "date": "2026-03-31",
+    "home_team": "Iraq",
+    "away_team": "Winner of ICP_SF_2",
+    "venue": "Estadio BBVA, Monterrey",
+    "notes": "Final Path 2 (Winner qualifies for WC Group I)"
+    }
+    ]
+    },
+    {
+    "category": "Qualifiers",
+    "sub_category": "UEFA Play-offs",
+    "matches": [
+    {
+    "match_id": "UEFA_A_SF1",
+    "date": "2026-03-26",
+    "home_team": "Italy",
+    "away_team": "Northern Ireland",
+    "notes": "Path A Semi-final"
+    },
+    {
+    "match_id": "UEFA_A_SF2",
+    "date": "2026-03-26",
+    "home_team": "Wales",
+    "away_team": "Bosnia and Herzegovina",
+    "notes": "Path A Semi-final"
+    },
+    {
+    "match_id": "UEFA_A_Final",
+    "date": "2026-03-31",
+    "home_team": "Winner of UEFA_A_SF1",
+    "away_team": "Winner of UEFA_A_SF2",
+    "notes": "Path A Final (Winner qualifies for WC Group B)"
+    },
+    {
+    "match_id": "UEFA_B_SF1",
+    "date": "2026-03-26",
+    "home_team": "Ukraine",
+    "away_team": "Sweden",
+    "notes": "Path B Semi-final"
+    },
+    {
+    "match_id": "UEFA_B_SF2",
+    "date": "2026-03-26",
+    "home_team": "Poland",
+    "away_team": "Albania",
+    "notes": "Path B Semi-final"
+    },
+    {
+    "match_id": "UEFA_B_Final",
+    "date": "2026-03-31",
+    "home_team": "Winner of UEFA_B_SF1",
+    "away_team": "Winner of UEFA_B_SF2",
+    "notes": "Path B Final (Winner qualifies for WC Group F)"
+    },
+    {
+    "match_id": "UEFA_C_SF1",
+    "date": "2026-03-26",
+    "home_team": "Türkiye",
+    "away_team": "Romania",
+    "notes": "Path C Semi-final"
+    },
+    {
+    "match_id": "UEFA_C_SF2",
+    "date": "2026-03-26",
+    "home_team": "Slovakia",
+    "away_team": "Kosovo",
+    "notes": "Path C Semi-final"
+    },
+    {
+    "match_id": "UEFA_C_Final",
+    "date": "2026-03-31",
+    "home_team": "Winner of UEFA_C_SF1",
+    "away_team": "Winner of UEFA_C_SF2",
+    "notes": "Path C Final (Winner qualifies for WC Group D)"
+    },
+    {
+    "match_id": "UEFA_D_SF1",
+    "date": "2026-03-26",
+    "home_team": "Denmark",
+    "away_team": "North Macedonia",
+    "notes": "Path D Semi-final"
+    },
+    {
+    "match_id": "UEFA_D_SF2",
+    "date": "2026-03-26",
+    "home_team": "Czechia",
+    "away_team": "Republic of Ireland",
+    "notes": "Path D Semi-final"
+    },
+    {
+    "match_id": "UEFA_D_Final",
+    "date": "2026-03-31",
+    "home_team": "Winner of UEFA_D_SF1",
+    "away_team": "Winner of UEFA_D_SF2",
+    "notes": "Path D Final (Winner qualifies for WC Group A)"
+    }
+    ]
+    },
+    {
+    "category": "World Cup 2026",
+    "sub_category": "Group Stage",
+    "matches": [
+    { "match_id": "1", "date": "2026-06-11", "home_team": "Mexico", "away_team": "South Africa", "group": "A", "venue": "Mexico City" },
+    { "match_id": "2", "date": "2026-06-11", "home_team": "South Korea", "away_team": "Winner of UEFA_D_Final", "group": "A", "venue": "Guadalajara" },
+    { "match_id": "3", "date": "2026-06-12", "home_team": "Canada", "away_team": "Winner of UEFA_A_Final", "group": "B", "venue": "Toronto" },
+    { "match_id": "4", "date": "2026-06-12", "home_team": "USA", "away_team": "Paraguay", "group": "D", "venue": "Los Angeles" },
+    { "match_id": "5", "date": "2026-06-13", "home_team": "Haiti", "away_team": "Scotland", "group": "C", "venue": "Boston" },
+    { "match_id": "6", "date": "2026-06-13", "home_team": "Australia", "away_team": "Winner of UEFA_C_Final", "group": "D", "venue": "Vancouver" },
+    { "match_id": "7", "date": "2026-06-13", "home_team": "Brazil", "away_team": "Morocco", "group": "C", "venue": "New York / New Jersey" },
+    { "match_id": "8", "date": "2026-06-13", "home_team": "Qatar", "away_team": "Switzerland", "group": "B", "venue": "San Francisco" },
+    { "match_id": "9", "date": "2026-06-14", "home_team": "Ivory Coast", "away_team": "Ecuador", "group": "E", "venue": "Philadelphia" },
+    { "match_id": "10", "date": "2026-06-14", "home_team": "Germany", "away_team": "Curaçao", "group": "E", "venue": "Houston" },
+    { "match_id": "11", "date": "2026-06-14", "home_team": "Netherlands", "away_team": "Japan", "group": "F", "venue": "Dallas" },
+    { "match_id": "12", "date": "2026-06-14", "home_team": "Winner of UEFA_B_Final", "away_team": "Tunisia", "group": "F", "venue": "Monterrey" },
+    { "match_id": "13", "date": "2026-06-15", "home_team": "Saudi Arabia", "away_team": "Uruguay", "group": "H", "venue": "Miami" },
+    { "match_id": "14", "date": "2026-06-15", "home_team": "Spain", "away_team": "Cape Verde", "group": "H", "venue": "Atlanta" },
+    { "match_id": "15", "date": "2026-06-15", "home_team": "Iran", "away_team": "New Zealand", "group": "G", "venue": "Los Angeles" },
+    { "match_id": "16", "date": "2026-06-15", "home_team": "Belgium", "away_team": "Egypt", "group": "G", "venue": "Seattle" },
+    { "match_id": "17", "date": "2026-06-16", "home_team": "France", "away_team": "Senegal", "group": "I", "venue": "New York / New Jersey" },
+    { "match_id": "18", "date": "2026-06-16", "home_team": "Winner of ICP_F_2", "away_team": "Norway", "group": "I", "venue": "Boston" },
+    { "match_id": "19", "date": "2026-06-16", "home_team": "Argentina", "away_team": "Algeria", "group": "J", "venue": "Kansas City" },
+    { "match_id": "20", "date": "2026-06-16", "home_team": "Austria", "away_team": "Jordan", "group": "J", "venue": "San Francisco" },
+    { "match_id": "21", "date": "2026-06-17", "home_team": "Ghana", "away_team": "Panama", "group": "L", "venue": "Toronto" },
+    { "match_id": "22", "date": "2026-06-17", "home_team": "England", "away_team": "Croatia", "group": "L", "venue": "Dallas" },
+    { "match_id": "23", "date": "2026-06-17", "home_team": "Portugal", "away_team": "Winner of ICP_F_1", "group": "K", "venue": "Houston" },
+    { "match_id": "24", "date": "2026-06-17", "home_team": "Uzbekistan", "away_team": "Colombia", "group": "K", "venue": "Mexico City" },
+    { "match_id": "25", "date": "2026-06-18", "home_team": "Winner of UEFA_D_Final", "away_team": "South Africa", "group": "A", "venue": "Atlanta" },
+    { "match_id": "26", "date": "2026-06-18", "home_team": "Switzerland", "away_team": "Winner of UEFA_A_Final", "group": "B", "venue": "Los Angeles" },
+    { "match_id": "27", "date": "2026-06-18", "home_team": "Canada", "away_team": "Qatar", "group": "B", "venue": "Vancouver" },
+    { "match_id": "28", "date": "2026-06-18", "home_team": "Mexico", "away_team": "South Korea", "group": "A", "venue": "Guadalajara" },
+    { "match_id": "29", "date": "2026-06-19", "home_team": "Brazil", "away_team": "Haiti", "group": "C", "venue": "Philadelphia" },
+    { "match_id": "30", "date": "2026-06-19", "home_team": "Scotland", "away_team": "Morocco", "group": "C", "venue": "Boston" },
+    { "match_id": "31", "date": "2026-06-19", "home_team": "Winner of UEFA_C_Final", "away_team": "Paraguay", "group": "D", "venue": "San Francisco" },
+    { "match_id": "32", "date": "2026-06-19", "home_team": "USA", "away_team": "Australia", "group": "D", "venue": "Seattle" },
+    { "match_id": "33", "date": "2026-06-20", "home_team": "Germany", "away_team": "Ivory Coast", "group": "E", "venue": "Toronto" },
+    { "match_id": "34", "date": "2026-06-20", "home_team": "Ecuador", "away_team": "Curaçao", "group": "E", "venue": "Kansas City" },
+    { "match_id": "35", "date": "2026-06-20", "home_team": "Netherlands", "away_team": "Winner of UEFA_B_Final", "group": "F", "venue": "Houston" },
+    { "match_id": "36", "date": "2026-06-20", "home_team": "Tunisia", "away_team": "Japan", "group": "F", "venue": "Monterrey" },
+    { "match_id": "37", "date": "2026-06-21", "home_team": "Uruguay", "away_team": "Cape Verde", "group": "H", "venue": "Miami" },
+    { "match_id": "38", "date": "2026-06-21", "home_team": "Spain", "away_team": "Saudi Arabia", "group": "H", "venue": "Atlanta" },
+    { "match_id": "39", "date": "2026-06-21", "home_team": "Belgium", "away_team": "Iran", "group": "G", "venue": "Los Angeles" },
+    { "match_id": "40", "date": "2026-06-21", "home_team": "New Zealand", "away_team": "Egypt", "group": "G", "venue": "Vancouver" },
+    { "match_id": "41", "date": "2026-06-22", "home_team": "Norway", "away_team": "Senegal", "group": "I", "venue": "New York / New Jersey" },
+    { "match_id": "42", "date": "2026-06-22", "home_team": "France", "away_team": "Winner of ICP_F_2", "group": "I", "venue": "Philadelphia" },
+    { "match_id": "43", "date": "2026-06-22", "home_team": "Argentina", "away_team": "Austria", "group": "J", "venue": "Dallas" },
+    { "match_id": "44", "date": "2026-06-22", "home_team": "Jordan", "away_team": "Algeria", "group": "J", "venue": "San Francisco" },
+    { "match_id": "45", "date": "2026-06-23", "home_team": "England", "away_team": "Ghana", "group": "L", "venue": "Boston" },
+    { "match_id": "46", "date": "2026-06-23", "home_team": "Panama", "away_team": "Croatia", "group": "L", "venue": "Toronto" },
+    { "match_id": "47", "date": "2026-06-23", "home_team": "Portugal", "away_team": "Uzbekistan", "group": "K", "venue": "Houston" },
+    { "match_id": "48", "date": "2026-06-23", "home_team": "Colombia", "away_team": "Winner of ICP_F_1", "group": "K", "venue": "Guadalajara" },
+    { "match_id": "49", "date": "2026-06-24", "home_team": "Scotland", "away_team": "Brazil", "group": "C", "venue": "Miami" },
+    { "match_id": "50", "date": "2026-06-24", "home_team": "Morocco", "away_team": "Haiti", "group": "C", "venue": "Atlanta" },
+    { "match_id": "51", "date": "2026-06-24", "home_team": "Switzerland", "away_team": "Canada", "group": "B", "venue": "Vancouver" },
+    { "match_id": "52", "date": "2026-06-24", "home_team": "Winner of UEFA_A_Final", "away_team": "Qatar", "group": "B", "venue": "Seattle" },
+    { "match_id": "53", "date": "2026-06-24", "home_team": "South Africa", "away_team": "South Korea", "group": "A", "venue": "Mexico City" },
+    { "match_id": "54", "date": "2026-06-24", "home_team": "Winner of UEFA_D_Final", "away_team": "Mexico", "group": "A", "venue": "Monterrey" },
+    { "match_id": "55", "date": "2026-06-25", "home_team": "Paraguay", "away_team": "Australia", "group": "D", "venue": "San Francisco" },
+    { "match_id": "56", "date": "2026-06-25", "home_team": "Winner of UEFA_C_Final", "away_team": "USA", "group": "D", "venue": "Los Angeles" },
+    { "match_id": "57", "date": "2026-06-25", "home_team": "Ecuador", "away_team": "Germany", "group": "E", "venue": "Philadelphia" },
+    { "match_id": "58", "date": "2026-06-25", "home_team": "Curaçao", "away_team": "Ivory Coast", "group": "E", "venue": "New York / New Jersey" },
+    { "match_id": "59", "date": "2026-06-25", "home_team": "Japan", "away_team": "Winner of UEFA_B_Final", "group": "F", "venue": "Kansas City" },
+    { "match_id": "60", "date": "2026-06-25", "home_team": "Tunisia", "away_team": "Netherlands", "group": "F", "venue": "Dallas" },
+    { "match_id": "61", "date": "2026-06-26", "home_team": "Cape Verde", "away_team": "Saudi Arabia", "group": "H", "venue": "Guadalajara" },
+    { "match_id": "62", "date": "2026-06-26", "home_team": "Uruguay", "away_team": "Spain", "group": "H", "venue": "Houston" },
+    { "match_id": "63", "date": "2026-06-26", "home_team": "New Zealand", "away_team": "Belgium", "group": "G", "venue": "Seattle" },
+    { "match_id": "64", "date": "2026-06-26", "home_team": "Egypt", "away_team": "Iran", "group": "G", "venue": "Vancouver" },
+    { "match_id": "65", "date": "2026-06-26", "home_team": "Senegal", "away_team": "Winner of ICP_F_2", "group": "I", "venue": "Atlanta" },
+    { "match_id": "66", "date": "2026-06-26", "home_team": "Norway", "away_team": "France", "group": "I", "venue": "Miami" },
+    { "match_id": "67", "date": "2026-06-27", "home_team": "Jordan", "away_team": "Argentina", "group": "J", "venue": "Kansas City" },
+    { "match_id": "68", "date": "2026-06-27", "home_team": "Algeria", "away_team": "Austria", "group": "J", "venue": "Dallas" },
+    { "match_id": "69", "date": "2026-06-27", "home_team": "Panama", "away_team": "England", "group": "L", "venue": "New York / New Jersey" },
+    { "match_id": "70", "date": "2026-06-27", "home_team": "Croatia", "away_team": "Ghana", "group": "L", "venue": "Philadelphia" },
+    { "match_id": "71", "date": "2026-06-27", "home_team": "Colombia", "away_team": "Portugal", "group": "K", "venue": "Boston" },
+    { "match_id": "72", "date": "2026-06-27", "home_team": "Winner of ICP_F_1", "away_team": "Uzbekistan", "group": "K", "venue": "Toronto" }
+    ]
+    },
+    {
+    "category": "World Cup 2026",
+    "sub_category": "Knockout Stage",
+    "matches": [
+    {
+    "match_id": "73",
+    "date": "2026-06-28",
+    "home_team": "Runner-up Group A",
+    "away_team": "Runner-up Group B",
+    "stage": "Round of 32",
+    "venue": "Los Angeles"
+    },
+    {
+    "match_id": "74",
+    "date": "2026-06-29",
+    "home_team": "Winner Group E",
+    "away_team": "3rd Group A/B/C/D/F",
+    "stage": "Round of 32",
+    "venue": "Boston"
+    },
+    {
+    "match_id": "75",
+    "date": "2026-06-29",
+    "home_team": "Winner Group F",
+    "away_team": "Runner-up Group C",
+    "stage": "Round of 32",
+    "venue": "Monterrey"
+    },
+    {
+    "match_id": "76",
+    "date": "2026-06-29",
+    "home_team": "Winner Group C",
+    "away_team": "Runner-up Group F",
+    "stage": "Round of 32",
+    "venue": "Houston"
+    },
+    {
+    "match_id": "77",
+    "date": "2026-06-30",
+    "home_team": "Winner Group I",
+    "away_team": "3rd Group C/D/F/G/H",
+    "stage": "Round of 32",
+    "venue": "New York / New Jersey"
+    },
+    {
+    "match_id": "78",
+    "date": "2026-06-30",
+    "home_team": "Runner-up Group E",
+    "away_team": "Runner-up Group I",
+    "stage": "Round of 32",
+    "venue": "Dallas"
+    },
+    {
+    "match_id": "79",
+    "date": "2026-06-30",
+    "home_team": "Winner Group A",
+    "away_team": "3rd Group C/E/F/H/I",
+    "stage": "Round of 32",
+    "venue": "Mexico City"
+    },
+    {
+    "match_id": "80",
+    "date": "2026-07-01",
+    "home_team": "Winner Group L",
+    "away_team": "3rd Group E/H/I/J/K",
+    "stage": "Round of 32",
+    "venue": "Atlanta"
+    },
+    {
+    "match_id": "81",
+    "date": "2026-07-01",
+    "home_team": "Winner Group D",
+    "away_team": "3rd Group B/E/F/I/J",
+    "stage": "Round of 32",
+    "venue": "San Francisco"
+    },
+    {
+    "match_id": "82",
+    "date": "2026-07-01",
+    "home_team": "Winner Group G",
+    "away_team": "3rd Group A/E/H/I/J",
+    "stage": "Round of 32",
+    "venue": "Seattle"
+    },
+    {
+    "match_id": "83",
+    "date": "2026-07-02",
+    "home_team": "Runner-up Group K",
+    "away_team": "Runner-up Group L",
+    "stage": "Round of 32",
+    "venue": "Toronto"
+    },
+    {
+    "match_id": "84",
+    "date": "2026-07-02",
+    "home_team": "Winner Group H",
+    "away_team": "Runner-up Group J",
+    "stage": "Round of 32",
+    "venue": "Los Angeles"
+    },
+    {
+    "match_id": "85",
+    "date": "2026-07-02",
+    "home_team": "Winner Group B",
+    "away_team": "3rd Group E/F/G/I/J",
+    "stage": "Round of 32",
+    "venue": "Vancouver"
+    },
+    {
+    "match_id": "86",
+    "date": "2026-07-03",
+    "home_team": "Winner Group J",
+    "away_team": "Runner-up Group H",
+    "stage": "Round of 32",
+    "venue": "Miami"
+    },
+    {
+    "match_id": "87",
+    "date": "2026-07-03",
+    "home_team": "Winner Group K",
+    "away_team": "3rd Group D/E/I/J/L",
+    "stage": "Round of 32",
+    "venue": "Kansas City"
+    },
+    {
+    "match_id": "88",
+    "date": "2026-07-03",
+    "home_team": "Runner-up Group D",
+    "away_team": "Runner-up Group G",
+    "stage": "Round of 32",
+    "venue": "Dallas"
+    },
+    {
+    "match_id": "89",
+    "date": "2026-07-04",
+    "home_team": "Winner Match 74",
+    "away_team": "Winner Match 77",
+    "stage": "Round of 16",
+    "venue": "Philadelphia"
+    },
+    {
+    "match_id": "90",
+    "date": "2026-07-04",
+    "home_team": "Winner Match 73",
+    "away_team": "Winner Match 75",
+    "stage": "Round of 16",
+    "venue": "Houston"
+    },
+    {
+    "match_id": "91",
+    "date": "2026-07-05",
+    "home_team": "Winner Match 76",
+    "away_team": "Winner Match 78",
+    "stage": "Round of 16",
+    "venue": "New York / New Jersey"
+    },
+    {
+    "match_id": "92",
+    "date": "2026-07-05",
+    "home_team": "Winner Match 79",
+    "away_team": "Winner Match 80",
+    "stage": "Round of 16",
+    "venue": "Mexico City"
+    },
+    {
+    "match_id": "93",
+    "date": "2026-07-06",
+    "home_team": "Winner Match 83",
+    "away_team": "Winner Match 84",
+    "stage": "Round of 16",
+    "venue": "Dallas"
+    },
+    {
+    "match_id": "94",
+    "date": "2026-07-06",
+    "home_team": "Winner Match 81",
+    "away_team": "Winner Match 82",
+    "stage": "Round of 16",
+    "venue": "Seattle"
+    },
+    {
+    "match_id": "95",
+    "date": "2026-07-07",
+    "home_team": "Winner Match 86",
+    "away_team": "Winner Match 88",
+    "stage": "Round of 16",
+    "venue": "Atlanta"
+    },
+    {
+    "match_id": "96",
+    "date": "2026-07-07",
+    "home_team": "Winner Match 85",
+    "away_team": "Winner Match 87",
+    "stage": "Round of 16",
+    "venue": "Vancouver"
+    },
+    {
+    "match_id": "97",
+    "date": "2026-07-09",
+    "home_team": "Winner Match 89",
+    "away_team": "Winner Match 90",
+    "stage": "Quarter-finals",
+    "venue": "Boston"
+    },
+    {
+    "match_id": "98",
+    "date": "2026-07-10",
+    "home_team": "Winner Match 93",
+    "away_team": "Winner Match 94",
+    "stage": "Quarter-finals",
+    "venue": "Los Angeles"
+    },
+    {
+    "match_id": "99",
+    "date": "2026-07-11",
+    "home_team": "Winner Match 91",
+    "away_team": "Winner Match 92",
+    "stage": "Quarter-finals",
+    "venue": "Miami"
+    },
+    {
+    "match_id": "100",
+    "date": "2026-07-11",
+    "home_team": "Winner Match 95",
+    "away_team": "Winner Match 96",
+    "stage": "Quarter-finals",
+    "venue": "Kansas City"
+    },
+    {
+    "match_id": "101",
+    "date": "2026-07-14",
+    "home_team": "Winner Match 97",
+    "away_team": "Winner Match 98",
+    "stage": "Semi-final",
+    "venue": "Dallas"
+    },
+    {
+    "match_id": "102",
+    "date": "2026-07-15",
+    "home_team": "Winner Match 99",
+    "away_team": "Winner Match 100",
+    "stage": "Semi-final",
+    "venue": "Atlanta"
+    },
+    {
+    "match_id": "103",
+    "date": "2026-07-18",
+    "home_team": "Loser Match 101",
+    "away_team": "Loser Match 102",
+    "stage": "Bronze Final",
+    "venue": "Miami"
+    },
+    {
+    "match_id": "104",
+    "date": "2026-07-19",
+    "home_team": "Winner Match 101",
+    "away_team": "Winner Match 102",
+    "stage": "Final",
+    "venue": "New York / New Jersey"
+    }
+    ]
+    }
+    ]

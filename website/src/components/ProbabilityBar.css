@@ -1,0 +1,97 @@
+.probability-bar {
+  width: 100%;
+}
+
+.probability-bar.compact {
+  font-size: 0.85rem;
+}
+
+.probability-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.team-label.home {
+  color: var(--color-home);
+}
+
+.team-label.away {
+  color: var(--color-away);
+}
+
+.draw-label {
+  color: var(--color-draw);
+}
+
+.bar-container {
+  display: flex;
+  height: 28px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--color-surface);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.compact .bar-container {
+  height: 20px;
+}
+
+.bar-segment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.75rem;
+  transition: width 0.3s ease;
+  min-width: 0;
+}
+
+.compact .bar-segment {
+  font-size: 0.65rem;
+}
+
+.bar-segment span {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.bar-segment.home {
+  background: linear-gradient(135deg, var(--color-home) 0%, #6d0000 100%);
+}
+
+.bar-segment.draw {
+  background: linear-gradient(135deg, var(--color-draw) 0%, #1a1a1a 100%);
+}
+
+.bar-segment.away {
+  background: linear-gradient(135deg, var(--color-away) 0%, #0a4a7a 100%);
+}
+
+.probability-values {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  padding: 0 0.25rem;
+}
+
+.value {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.value.home {
+  color: var(--color-home);
+}
+
+.value.draw {
+  color: var(--color-draw);
+}
+
+.value.away {
+  color: var(--color-away);
+}
+

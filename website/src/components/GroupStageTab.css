@@ -1,0 +1,23 @@
+.groupstage-tab {
+  animation: fadeIn 0.3s ease;
+}
+
+.groups-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 500px) {
+  .groups-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.error {
+  text-align: center;
+  padding: 4rem;
+  color: #e74c3c;
+  font-size: 1.2rem;
+}
+

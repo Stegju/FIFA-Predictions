@@ -1,0 +1,111 @@
+.netherlands-tab {
+  animation: fadeIn 0.3s ease;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.flag-banner {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.path-visualization {
+  margin: 3rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.path-stage {
+  position: relative;
+}
+
+.stage-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.stage-label {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.stage-prob {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ff8c00; /* Dutch Orange */
+}
+
+.stage-progress-container {
+  height: 12px;
+  background: var(--color-surface);
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.stage-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #ff8c00 0%, #ff4500 100%);
+  border-radius: 6px;
+  transition: width 1s ease-in-out;
+}
+
+.path-connector {
+  height: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.connector-line {
+  width: 2px;
+  background: var(--color-border);
+}
+
+.analysis-card {
+  background: var(--color-card);
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.analysis-card h3 {
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+}
+
+.analysis-card p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.info-item span {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+

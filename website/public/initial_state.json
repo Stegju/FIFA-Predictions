@@ -1,0 +1,2664 @@
+{
+  "elo_ratings": {
+    "Scotland": 1714.7,
+    "England": 1924.0,
+    "Wales": 1691.5,
+    "Northern Ireland": 1542.2,
+    "United States": 1726.3,
+    "Canada": 1768.5,
+    "Uruguay": 1843.1,
+    "Argentina": 2006.5,
+    "Austria": 1738.5,
+    "Hungary": 1680.4,
+    "Czechoslovakia": 1689.1,
+    "Belgium": 1829.8,
+    "France": 1958.0,
+    "Switzerland": 1815.1,
+    "Guernsey": 1681.4,
+    "Alderney": 1116.3,
+    "Jersey": 1743.2,
+    "Netherlands": 1870.9,
+    "Guyana": 1427.9,
+    "Trinidad and Tobago": 1510.1,
+    "Germany": 1854.6,
+    "Sweden": 1645.3,
+    "Norway": 1765.1,
+    "Denmark": 1775.0,
+    "Italy": 1821.2,
+    "Chile": 1679.9,
+    "Russia": 1736.4,
+    "Finland": 1531.2,
+    "Luxembourg": 1384.2,
+    "Catalonia": 1618.5,
+    "Philippines": 1310.6,
+    "China PR": 1499.5,
+    "Brazil": 1911.7,
+    "Basque Country": 1726.4,
+    "Japan": 1826.2,
+    "Paraguay": 1785.8,
+    "Romania": 1612.3,
+    "Greece": 1684.9,
+    "Egypt": 1700.7,
+    "Spain": 2021.3,
+    "Yugoslavia": 1733.4,
+    "Estonia": 1369.9,
+    "Suriname": 1472.7,
+    "Provence": 1456.4,
+    "Costa Rica": 1722.1,
+    "El Salvador": 1490.7,
+    "Guatemala": 1579.3,
+    "Poland": 1703.0,
+    "Portugal": 1883.0,
+    "Brittany": 1503.6,
+    "New Zealand": 1660.8,
+    "Australia": 1781.6,
+    "Latvia": 1318.7,
+    "Galicia": 1529.8,
+    "Central Spain": 1504.2,
+    "Mexico": 1802.1,
+    "Andalusia": 1587.0,
+    "Asturias": 1516.1,
+    "Lithuania": 1308.2,
+    "Turkey": 1790.1,
+    "Aruba": 1217.7,
+    "Curaçao": 1452.4,
+    "Bulgaria": 1477.8,
+    "Republic of Ireland": 1634.8,
+    "South Africa": 1619.2,
+    "Haiti": 1596.9,
+    "Jamaica": 1595.3,
+    "Kenya": 1451.4,
+    "Uganda": 1521.9,
+    "Bolivia": 1636.0,
+    "Peru": 1677.8,
+    "Honduras": 1587.3,
+    "Belarus": 1483.0,
+    "Ukraine": 1777.7,
+    "Barbados": 1228.6,
+    "Nicaragua": 1436.7,
+    "Cuba": 1412.7,
+    "Martinique": 1479.4,
+    "Dominica": 1209.9,
+    "Silesia": 1494.3,
+    "Guadeloupe": 1469.7,
+    "Israel": 1578.3,
+    "Indonesia": 1438.6,
+    "French Guiana": 1410.7,
+    "Saint Lucia": 1287.7,
+    "Colombia": 1895.6,
+    "Panama": 1731.2,
+    "Venezuela": 1696.3,
+    "Ecuador": 1863.5,
+    "Saint Kitts and Nevis": 1315.4,
+    "Grenada": 1279.9,
+    "India": 1266.3,
+    "Slovakia": 1656.5,
+    "Manchukuo": 1452.2,
+    "Croatia": 1845.2,
+    "Lebanon": 1426.6,
+    "Puerto Rico": 1341.5,
+    "Afghanistan": 1259.4,
+    "Iran": 1796.5,
+    "Mongolia": 1050.6,
+    "Tanzania": 1393.7,
+    "Zimbabwe": 1425.2,
+    "Zambia": 1481.9,
+    "Iceland": 1549.0,
+    "Albania": 1605.1,
+    "Montenegro": 1461.9,
+    "Madagascar": 1473.0,
+    "Mauritius": 1214.6,
+    "Réunion": 1550.9,
+    "Zanzibar": 1488.4,
+    "Djibouti": 1127.5,
+    "Ethiopia": 1382.4,
+    "DR Congo": 1671.1,
+    "South Korea": 1790.5,
+    "Vietnam": 1440.6,
+    "Macau": 953.3,
+    "Dominican Republic": 1416.2,
+    "Cyprus": 1333.8,
+    "Sierra Leone": 1480.9,
+    "Nigeria": 1685.8,
+    "Syria": 1550.8,
+    "Serbia": 1708.1,
+    "Taiwan": 1093.0,
+    "Ghana": 1589.5,
+    "Myanmar": 1183.3,
+    "New Caledonia": 1545.8,
+    "Vanuatu": 1427.5,
+    "Fiji": 1452.5,
+    "Pakistan": 1071.4,
+    "Sri Lanka": 1064.4,
+    "German DR": 1655.1,
+    "Tahiti": 1478.1,
+    "Gambia": 1487.5,
+    "Hong Kong": 1303.7,
+    "Singapore": 1308.2,
+    "Malaysia": 1435.2,
+    "Guinea-Bissau": 1383.6,
+    "Saarland": 1431.3,
+    "Burundi": 1382.3,
+    "Cameroon": 1620.5,
+    "Kernow": 1589.8,
+    "Cambodia": 1079.0,
+    "Thailand": 1486.0,
+    "Vietnam Republic": 1371.0,
+    "Kyrgyzstan": 1427.5,
+    "Moldova": 1295.5,
+    "North Vietnam": 1475.0,
+    "Togo": 1421.7,
+    "North Korea": 1477.3,
+    "Sudan": 1475.9,
+    "Malta": 1282.9,
+    "Tunisia": 1699.0,
+    "Libya": 1482.3,
+    "Malawi": 1396.5,
+    "Morocco": 1819.3,
+    "Benin": 1511.8,
+    "Cape Verde": 1628.0,
+    "Ivory Coast": 1685.9,
+    "Burkina Faso": 1658.0,
+    "Gabon": 1555.6,
+    "Congo": 1377.7,
+    "Mali": 1637.6,
+    "Central African Republic": 1401.9,
+    "Iraq": 1667.2,
+    "Saint Vincent and the Grenadines": 1342.7,
+    "Senegal": 1791.2,
+    "Laos": 1019.7,
+    "Mauritania": 1399.0,
+    "Liberia": 1379.5,
+    "Chad": 1258.2,
+    "Niger": 1443.5,
+    "Guinea": 1546.8,
+    "Algeria": 1739.1,
+    "Kuwait": 1433.8,
+    "Jordan": 1669.7,
+    "Papua New Guinea": 1440.7,
+    "Solomon Islands": 1437.9,
+    "Somalia": 1129.0,
+    "Saudi Arabia": 1641.4,
+    "Bermuda": 1341.2,
+    "Palestine": 1542.8,
+    "Bahrain": 1508.1,
+    "Yemen": 1312.5,
+    "Oman": 1556.9,
+    "Wallis Islands and Futuna": 1320.8,
+    "Corsica": 1548.4,
+    "Western Australia": 1402.3,
+    "Eswatini": 1310.9,
+    "Botswana": 1404.1,
+    "Qatar": 1565.3,
+    "Lesotho": 1355.6,
+    "Bahamas": 1104.7,
+    "Brunei": 987.6,
+    "Cook Islands": 1208.9,
+    "Yemen DPR": 1365.2,
+    "United Arab Emirates": 1588.4,
+    "Faroe Islands": 1360.9,
+    "Nepal": 1141.3,
+    "Antigua and Barbuda": 1222.3,
+    "Bangladesh": 1154.6,
+    "Seychelles": 1064.0,
+    "Equatorial Guinea": 1511.7,
+    "Mozambique": 1483.5,
+    "Guam": 1043.2,
+    "Angola": 1534.8,
+    "São Tomé and Príncipe": 1196.4,
+    "Rwanda": 1390.2,
+    "Northern Cyprus": 1636.6,
+    "Armenia": 1424.3,
+    "Georgia": 1577.1,
+    "Azerbaijan": 1363.0,
+    "Kazakhstan": 1432.9,
+    "Comoros": 1431.7,
+    "Maldives": 1096.0,
+    "Tonga": 1134.9,
+    "Tuvalu": 1279.5,
+    "Kiribati": 1337.6,
+    "Samoa": 1276.4,
+    "Greenland": 1475.0,
+    "Liechtenstein": 1038.6,
+    "Bhutan": 973.2,
+    "South Yemen": 1470.2,
+    "Niue": 1471.6,
+    "American Samoa": 1117.5,
+    "Belize": 1316.8,
+    "Cayman Islands": 1148.1,
+    "Anguilla": 1013.3,
+    "British Virgin Islands": 1075.5,
+    "Palau": 1455.4,
+    "Sint Maarten": 1325.4,
+    "Namibia": 1408.0,
+    "Ynys Môn": 1642.8,
+    "Shetland": 1483.3,
+    "Åland Islands": 1471.6,
+    "Saint Martin": 1265.7,
+    "San Marino": 911.8,
+    "Montserrat": 1255.3,
+    "Slovenia": 1667.5,
+    "Isle of Wight": 1611.7,
+    "Turkmenistan": 1359.8,
+    "Tajikistan": 1426.5,
+    "Uzbekistan": 1731.7,
+    "Eritrea": 1207.5,
+    "Isle of Man": 1660.9,
+    "Gibraltar": 1122.1,
+    "North Macedonia": 1589.5,
+    "Czech Republic": 1679.0,
+    "Bosnia and Herzegovina": 1554.2,
+    "Canary Islands": 1504.9,
+    "Andorra": 1122.5,
+    "Frøya": 1249.6,
+    "Hitra": 1380.0,
+    "United States Virgin Islands": 1052.5,
+    "Northern Mariana Islands": 1069.9,
+    "Turks and Caicos Islands": 1117.7,
+    "Micronesia": 1405.7,
+    "Rhodes": 1592.6,
+    "Saare County": 1339.9,
+    "Gotland": 1398.5,
+    "Monaco": 1497.5,
+    "Tibet": 1325.8,
+    "Orkney": 1411.7,
+    "Falkland Islands": 1280.8,
+    "Mayotte": 1437.8,
+    "Vatican City": 1428.0,
+    "Timor-Leste": 980.1,
+    "Sark": 1429.7,
+    "Sealand": 1488.9,
+    "Occitania": 1628.2,
+    "Chechnya": 1478.3,
+    "Ambazonia": 1412.9,
+    "Western Isles": 1435.2,
+    "Kosovo": 1654.1,
+    "Republic of St. Pauli": 1458.1,
+    "Găgăuzia": 1448.7,
+    "Crimea": 1518.2,
+    "Sápmi": 1441.4,
+    "Romani people": 1463.5,
+    "Menorca": 1526.3,
+    "Iraqi Kurdistan": 1603.3,
+    "Padania": 1653.0,
+    "Arameans Suryoye": 1553.1,
+    "Gozo": 1459.7,
+    "Two Sicilies": 1429.3,
+    "Saint Barthélemy": 1423.4,
+    "Saint Pierre and Miquelon": 1375.2,
+    "Bonaire": 1217.1,
+    "Chagos Islands": 1400.6,
+    "Raetia": 1429.3,
+    "Cilento": 1491.5,
+    "Western Sahara": 1491.6,
+    "Darfur": 1388.9,
+    "Tamil Eelam": 1515.4,
+    "South Sudan": 1265.7,
+    "Abkhazia": 1603.5,
+    "Artsakh": 1531.0,
+    "Madrid": 1486.9,
+    "Saugeais": 1495.2,
+    "Ellan Vannin": 1555.5,
+    "Somaliland": 1476.7,
+    "Franconia": 1500.3,
+    "County of Nice": 1594.5,
+    "South Ossetia": 1497.7,
+    "Seborga": 1483.8,
+    "Székely Land": 1473.2,
+    "Luhansk PR": 1493.6,
+    "Donetsk PR": 1518.8,
+    "Felvidék": 1515.9,
+    "Panjab": 1546.8,
+    "United Koreans in Japan": 1488.4,
+    "Western Armenia": 1485.3,
+    "Kárpátalja": 1580.4,
+    "Délvidék": 1494.6,
+    "Barawa": 1393.7,
+    "Ryūkyū": 1487.7,
+    "Yorkshire": 1537.3,
+    "Surrey": 1513.7,
+    "Kabylia": 1467.3,
+    "Matabeleland": 1499.1,
+    "Cascadia": 1532.2,
+    "Parishes of Jersey": 1504.2,
+    "Chameria": 1518.0,
+    "Saint Helena": 1379.8,
+    "Yoruba Nation": 1481.1,
+    "Biafra": 1519.8,
+    "Mapuche": 1500.9,
+    "Maule Sur": 1534.1,
+    "Aymara": 1465.0,
+    "Elba Island": 1505.5,
+    "West Papua": 1495.9,
+    "Ticino": 1457.0,
+    "Hmong": 1473.8,
+    "Marshall Islands": 1433.9
+  },
+  "match_counts": {
+    "Scotland": 847,
+    "England": 1086,
+    "Wales": 722,
+    "Northern Ireland": 703,
+    "United States": 786,
+    "Canada": 465,
+    "Uruguay": 964,
+    "Argentina": 1062,
+    "Austria": 857,
+    "Hungary": 1002,
+    "Czechoslovakia": 520,
+    "Belgium": 849,
+    "France": 931,
+    "Switzerland": 879,
+    "Guernsey": 240,
+    "Alderney": 135,
+    "Jersey": 235,
+    "Netherlands": 875,
+    "Guyana": 309,
+    "Trinidad and Tobago": 739,
+    "Germany": 1027,
+    "Sweden": 1097,
+    "Norway": 868,
+    "Denmark": 870,
+    "Italy": 889,
+    "Chile": 830,
+    "Russia": 744,
+    "Finland": 814,
+    "Luxembourg": 465,
+    "Catalonia": 48,
+    "Philippines": 338,
+    "China PR": 697,
+    "Brazil": 1055,
+    "Basque Country": 58,
+    "Japan": 787,
+    "Paraguay": 780,
+    "Romania": 761,
+    "Greece": 629,
+    "Egypt": 743,
+    "Spain": 779,
+    "Yugoslavia": 485,
+    "Estonia": 546,
+    "Suriname": 390,
+    "Provence": 19,
+    "Costa Rica": 712,
+    "El Salvador": 602,
+    "Guatemala": 543,
+    "Poland": 888,
+    "Portugal": 691,
+    "Brittany": 12,
+    "New Zealand": 412,
+    "Australia": 577,
+    "Latvia": 459,
+    "Galicia": 10,
+    "Central Spain": 2,
+    "Mexico": 996,
+    "Andalusia": 13,
+    "Asturias": 1,
+    "Lithuania": 429,
+    "Turkey": 638,
+    "Aruba": 147,
+    "Curaçao": 373,
+    "Bulgaria": 731,
+    "Republic of Ireland": 628,
+    "South Africa": 469,
+    "Haiti": 498,
+    "Jamaica": 649,
+    "Kenya": 701,
+    "Uganda": 680,
+    "Bolivia": 527,
+    "Peru": 710,
+    "Honduras": 610,
+    "Belarus": 311,
+    "Ukraine": 334,
+    "Barbados": 298,
+    "Nicaragua": 211,
+    "Cuba": 393,
+    "Martinique": 329,
+    "Dominica": 211,
+    "Silesia": 8,
+    "Guadeloupe": 271,
+    "Israel": 496,
+    "Indonesia": 721,
+    "French Guiana": 179,
+    "Saint Lucia": 227,
+    "Colombia": 634,
+    "Panama": 523,
+    "Venezuela": 456,
+    "Ecuador": 587,
+    "Saint Kitts and Nevis": 222,
+    "Grenada": 254,
+    "India": 530,
+    "Slovakia": 363,
+    "Manchukuo": 3,
+    "Croatia": 392,
+    "Lebanon": 333,
+    "Puerto Rico": 158,
+    "Afghanistan": 144,
+    "Iran": 608,
+    "Mongolia": 101,
+    "Tanzania": 591,
+    "Zimbabwe": 487,
+    "Zambia": 787,
+    "Iceland": 517,
+    "Albania": 394,
+    "Montenegro": 166,
+    "Madagascar": 315,
+    "Mauritius": 325,
+    "Réunion": 124,
+    "Zanzibar": 209,
+    "Djibouti": 111,
+    "Ethiopia": 405,
+    "DR Congo": 514,
+    "South Korea": 1003,
+    "Vietnam": 296,
+    "Macau": 143,
+    "Dominican Republic": 154,
+    "Cyprus": 422,
+    "Sierra Leone": 296,
+    "Nigeria": 645,
+    "Syria": 483,
+    "Serbia": 342,
+    "Taiwan": 235,
+    "Ghana": 665,
+    "Myanmar": 510,
+    "New Caledonia": 264,
+    "Vanuatu": 213,
+    "Fiji": 267,
+    "Pakistan": 244,
+    "Sri Lanka": 248,
+    "German DR": 298,
+    "Tahiti": 242,
+    "Gambia": 262,
+    "Hong Kong": 444,
+    "Singapore": 694,
+    "Malaysia": 835,
+    "Guinea-Bissau": 186,
+    "Saarland": 9,
+    "Burundi": 215,
+    "Cameroon": 606,
+    "Kernow": 12,
+    "Cambodia": 293,
+    "Thailand": 863,
+    "Vietnam Republic": 195,
+    "Kyrgyzstan": 187,
+    "Moldova": 295,
+    "North Vietnam": 24,
+    "Togo": 441,
+    "North Korea": 389,
+    "Sudan": 463,
+    "Malta": 456,
+    "Tunisia": 668,
+    "Libya": 380,
+    "Malawi": 639,
+    "Morocco": 603,
+    "Benin": 315,
+    "Cape Verde": 229,
+    "Ivory Coast": 626,
+    "Burkina Faso": 454,
+    "Gabon": 398,
+    "Congo": 404,
+    "Mali": 560,
+    "Central African Republic": 134,
+    "Iraq": 651,
+    "Saint Vincent and the Grenadines": 232,
+    "Senegal": 625,
+    "Laos": 224,
+    "Mauritania": 266,
+    "Liberia": 296,
+    "Chad": 136,
+    "Niger": 254,
+    "Guinea": 534,
+    "Algeria": 605,
+    "Kuwait": 683,
+    "Jordan": 477,
+    "Papua New Guinea": 155,
+    "Solomon Islands": 212,
+    "Somalia": 124,
+    "Saudi Arabia": 736,
+    "Bermuda": 188,
+    "Palestine": 241,
+    "Bahrain": 583,
+    "Yemen": 266,
+    "Oman": 542,
+    "Wallis Islands and Futuna": 24,
+    "Corsica": 9,
+    "Western Australia": 32,
+    "Eswatini": 272,
+    "Botswana": 325,
+    "Qatar": 633,
+    "Lesotho": 293,
+    "Bahamas": 63,
+    "Brunei": 137,
+    "Cook Islands": 53,
+    "Yemen DPR": 25,
+    "United Arab Emirates": 612,
+    "Faroe Islands": 284,
+    "Nepal": 268,
+    "Antigua and Barbuda": 229,
+    "Bangladesh": 303,
+    "Seychelles": 176,
+    "Equatorial Guinea": 171,
+    "Mozambique": 368,
+    "Guam": 117,
+    "Angola": 408,
+    "São Tomé and Príncipe": 71,
+    "Rwanda": 275,
+    "Northern Cyprus": 34,
+    "Armenia": 269,
+    "Georgia": 303,
+    "Azerbaijan": 306,
+    "Kazakhstan": 265,
+    "Comoros": 143,
+    "Maldives": 231,
+    "Tonga": 68,
+    "Tuvalu": 39,
+    "Kiribati": 11,
+    "Samoa": 71,
+    "Greenland": 76,
+    "Liechtenstein": 255,
+    "Bhutan": 109,
+    "South Yemen": 3,
+    "Niue": 2,
+    "American Samoa": 53,
+    "Belize": 117,
+    "Cayman Islands": 114,
+    "Anguilla": 87,
+    "British Virgin Islands": 117,
+    "Palau": 2,
+    "Sint Maarten": 58,
+    "Namibia": 275,
+    "Ynys Môn": 67,
+    "Shetland": 58,
+    "Åland Islands": 51,
+    "Saint Martin": 66,
+    "San Marino": 221,
+    "Montserrat": 64,
+    "Slovenia": 312,
+    "Isle of Wight": 48,
+    "Turkmenistan": 174,
+    "Tajikistan": 199,
+    "Uzbekistan": 349,
+    "Eritrea": 71,
+    "Isle of Man": 58,
+    "Gibraltar": 157,
+    "North Macedonia": 302,
+    "Czech Republic": 356,
+    "Bosnia and Herzegovina": 279,
+    "Canary Islands": 4,
+    "Andorra": 224,
+    "Frøya": 37,
+    "Hitra": 23,
+    "United States Virgin Islands": 76,
+    "Northern Mariana Islands": 30,
+    "Turks and Caicos Islands": 52,
+    "Micronesia": 7,
+    "Rhodes": 18,
+    "Saare County": 35,
+    "Gotland": 30,
+    "Monaco": 24,
+    "Tibet": 16,
+    "Orkney": 28,
+    "Falkland Islands": 33,
+    "Mayotte": 38,
+    "Vatican City": 7,
+    "Timor-Leste": 86,
+    "Sark": 4,
+    "Sealand": 12,
+    "Occitania": 33,
+    "Chechnya": 3,
+    "Ambazonia": 6,
+    "Western Isles": 34,
+    "Kosovo": 100,
+    "Republic of St. Pauli": 4,
+    "Găgăuzia": 3,
+    "Crimea": 5,
+    "Sápmi": 29,
+    "Romani people": 7,
+    "Menorca": 25,
+    "Iraqi Kurdistan": 27,
+    "Padania": 44,
+    "Arameans Suryoye": 10,
+    "Gozo": 14,
+    "Two Sicilies": 6,
+    "Saint Barthélemy": 10,
+    "Saint Pierre and Miquelon": 7,
+    "Bonaire": 41,
+    "Chagos Islands": 16,
+    "Raetia": 26,
+    "Cilento": 1,
+    "Western Sahara": 5,
+    "Darfur": 7,
+    "Tamil Eelam": 24,
+    "South Sudan": 76,
+    "Abkhazia": 32,
+    "Artsakh": 11,
+    "Madrid": 1,
+    "Saugeais": 1,
+    "Ellan Vannin": 22,
+    "Somaliland": 6,
+    "Franconia": 3,
+    "County of Nice": 9,
+    "South Ossetia": 16,
+    "Seborga": 1,
+    "Székely Land": 27,
+    "Luhansk PR": 6,
+    "Donetsk PR": 6,
+    "Felvidék": 12,
+    "Panjab": 19,
+    "United Koreans in Japan": 12,
+    "Western Armenia": 16,
+    "Kárpátalja": 11,
+    "Délvidék": 2,
+    "Barawa": 12,
+    "Ryūkyū": 1,
+    "Yorkshire": 7,
+    "Surrey": 1,
+    "Kabylia": 6,
+    "Matabeleland": 8,
+    "Cascadia": 7,
+    "Parishes of Jersey": 3,
+    "Chameria": 7,
+    "Saint Helena": 8,
+    "Yoruba Nation": 2,
+    "Biafra": 3,
+    "Mapuche": 2,
+    "Maule Sur": 2,
+    "Aymara": 2,
+    "Elba Island": 1,
+    "West Papua": 1,
+    "Ticino": 2,
+    "Hmong": 3,
+    "Marshall Islands": 2
+  },
+  "fifa_rankings": {
+    "Afghanistan": {
+      "rank": 151,
+      "points": 1034.37
+    },
+    "Albania": {
+      "rank": 66,
+      "points": 1379.4
+    },
+    "Algeria": {
+      "rank": 44,
+      "points": 1474.13
+    },
+    "American Samoa": {
+      "rank": 188,
+      "points": 890.97
+    },
+    "Andorra": {
+      "rank": 162,
+      "points": 996.05
+    },
+    "Angola": {
+      "rank": 92,
+      "points": 1248.94
+    },
+    "Anguilla": {
+      "rank": 209,
+      "points": 779.86
+    },
+    "Antigua and Barbuda": {
+      "rank": 148,
+      "points": 1052.8
+    },
+    "Argentina": {
+      "rank": 1,
+      "points": 1860.14
+    },
+    "Armenia": {
+      "rank": 96,
+      "points": 1230.79
+    },
+    "Aruba": {
+      "rank": 194,
+      "points": 873.9
+    },
+    "Australia": {
+      "rank": 23,
+      "points": 1571.29
+    },
+    "Austria": {
+      "rank": 25,
+      "points": 1560.03
+    },
+    "Azerbaijan": {
+      "rank": 111,
+      "points": 1179.88
+    },
+    "Bahamas": {
+      "rank": 203,
+      "points": 823.58
+    },
+    "Bahrain": {
+      "rank": 81,
+      "points": 1302.86
+    },
+    "Bangladesh": {
+      "rank": 185,
+      "points": 896.67
+    },
+    "Barbados": {
+      "rank": 177,
+      "points": 932.64
+    },
+    "Belarus": {
+      "rank": 98,
+      "points": 1219.78
+    },
+    "Belgium": {
+      "rank": 3,
+      "points": 1797.98
+    },
+    "Belize": {
+      "rank": 184,
+      "points": 901.43
+    },
+    "Benin": {
+      "rank": 91,
+      "points": 1254.18
+    },
+    "Bermuda": {
+      "rank": 171,
+      "points": 971.15
+    },
+    "Bhutan": {
+      "rank": 183,
+      "points": 904.1
+    },
+    "Bolivia": {
+      "rank": 84,
+      "points": 1282.43
+    },
+    "Bosnia and Herzegovina": {
+      "rank": 75,
+      "points": 1332.3
+    },
+    "Botswana": {
+      "rank": 145,
+      "points": 1064.19
+    },
+    "Brazil": {
+      "rank": 4,
+      "points": 1791.85
+    },
+    "British Virgin Islands": {
+      "rank": 207,
+      "points": 801.29
+    },
+    "Brunei Darussalam": {
+      "rank": 191,
+      "points": 881.73
+    },
+    "Bulgaria": {
+      "rank": 82,
+      "points": 1295.5
+    },
+    "Burkina Faso": {
+      "rank": 67,
+      "points": 1375.16
+    },
+    "Burundi": {
+      "rank": 140,
+      "points": 1091.24
+    },
+    "Cabo Verde": {
+      "rank": 65,
+      "points": 1380.53
+    },
+    "Cambodia": {
+      "rank": 180,
+      "points": 924.52
+    },
+    "Cameroon": {
+      "rank": 49,
+      "points": 1458.47
+    },
+    "Canada": {
+      "rank": 48,
+      "points": 1461.74
+    },
+    "Cayman Islands": {
+      "rank": 195,
+      "points": 865.34
+    },
+    "Central African Republic": {
+      "rank": 127,
+      "points": 1129.3
+    },
+    "Chad": {
+      "rank": 178,
+      "points": 929.97
+    },
+    "Chile": {
+      "rank": 40,
+      "points": 1496.13
+    },
+    "China PR": {
+      "rank": 88,
+      "points": 1267.51
+    },
+    "Chinese Taipei": {
+      "rank": 163,
+      "points": 991.34
+    },
+    "Colombia": {
+      "rank": 12,
+      "points": 1669.44
+    },
+    "Comoros": {
+      "rank": 119,
+      "points": 1158.71
+    },
+    "Congo": {
+      "rank": 113,
+      "points": 1176.45
+    },
+    "Congo DR": {
+      "rank": 61,
+      "points": 1400.93
+    },
+    "Cook Islands": {
+      "rank": 187,
+      "points": 896.59
+    },
+    "Costa Rica": {
+      "rank": 52,
+      "points": 1454.2
+    },
+    "Croatia": {
+      "rank": 9,
+      "points": 1728.3
+    },
+    "Cuba": {
+      "rank": 169,
+      "points": 975.01
+    },
+    "Curacao": {
+      "rank": 87,
+      "points": 1272.71
+    },
+    "Cyprus": {
+      "rank": 126,
+      "points": 1136.78
+    },
+    "Czechia": {
+      "rank": 34,
+      "points": 1506.23
+    },
+    "Côte d'Ivoire": {
+      "rank": 37,
+      "points": 1499.69
+    },
+    "Denmark": {
+      "rank": 21,
+      "points": 1610.76
+    },
+    "Djibouti": {
+      "rank": 193,
+      "points": 875.13
+    },
+    "Dominica": {
+      "rank": 182,
+      "points": 912.93
+    },
+    "Dominican Republic": {
+      "rank": 150,
+      "points": 1045.64
+    },
+    "Ecuador": {
+      "rank": 30,
+      "points": 1517.54
+    },
+    "Egypt": {
+      "rank": 36,
+      "points": 1502.34
+    },
+    "El Salvador": {
+      "rank": 80,
+      "points": 1303.65
+    },
+    "England": {
+      "rank": 5,
+      "points": 1787.88
+    },
+    "Equatorial Guinea": {
+      "rank": 89,
+      "points": 1260.5
+    },
+    "Estonia": {
+      "rank": 123,
+      "points": 1146.47
+    },
+    "Eswatini": {
+      "rank": 154,
+      "points": 1025.18
+    },
+    "Ethiopia": {
+      "rank": 143,
+      "points": 1066.16
+    },
+    "Faroe Islands": {
+      "rank": 139,
+      "points": 1093.7
+    },
+    "Fiji": {
+      "rank": 166,
+      "points": 983.81
+    },
+    "Finland": {
+      "rank": 63,
+      "points": 1393.4
+    },
+    "France": {
+      "rank": 2,
+      "points": 1837.47
+    },
+    "Gabon": {
+      "rank": 83,
+      "points": 1288.45
+    },
+    "Georgia": {
+      "rank": 74,
+      "points": 1338.91
+    },
+    "Germany": {
+      "rank": 16,
+      "points": 1646.78
+    },
+    "Ghana": {
+      "rank": 64,
+      "points": 1381.25
+    },
+    "Gibraltar": {
+      "rank": 198,
+      "points": 836.14
+    },
+    "Greece": {
+      "rank": 51,
+      "points": 1455.95
+    },
+    "Grenada": {
+      "rank": 173,
+      "points": 953.67
+    },
+    "Guam": {
+      "rank": 204,
+      "points": 821.91
+    },
+    "Guatemala": {
+      "rank": 106,
+      "points": 1199.21
+    },
+    "Guinea": {
+      "rank": 77,
+      "points": 1324.8
+    },
+    "Guinea-Bissau": {
+      "rank": 115,
+      "points": 1168.49
+    },
+    "Guyana": {
+      "rank": 153,
+      "points": 1026.61
+    },
+    "Haiti": {
+      "rank": 86,
+      "points": 1274.46
+    },
+    "Honduras": {
+      "rank": 78,
+      "points": 1313.05
+    },
+    "Hong Kong": {
+      "rank": 157,
+      "points": 1011.91
+    },
+    "Hungary": {
+      "rank": 27,
+      "points": 1529.0
+    },
+    "IR Iran": {
+      "rank": 20,
+      "points": 1611.16
+    },
+    "Iceland": {
+      "rank": 70,
+      "points": 1353.48
+    },
+    "India": {
+      "rank": 124,
+      "points": 1139.39
+    },
+    "Indonesia": {
+      "rank": 134,
+      "points": 1108.73
+    },
+    "Iraq": {
+      "rank": 55,
+      "points": 1433.07
+    },
+    "Israel": {
+      "rank": 79,
+      "points": 1312.54
+    },
+    "Italy": {
+      "rank": 10,
+      "points": 1724.37
+    },
+    "Jamaica": {
+      "rank": 53,
+      "points": 1442.82
+    },
+    "Japan": {
+      "rank": 17,
+      "points": 1628.81
+    },
+    "Jordan": {
+      "rank": 68,
+      "points": 1374.13
+    },
+    "Kazakhstan": {
+      "rank": 109,
+      "points": 1193.62
+    },
+    "Kenya": {
+      "rank": 108,
+      "points": 1195.45
+    },
+    "Korea DPR": {
+      "rank": 110,
+      "points": 1183.96
+    },
+    "Korea Republic": {
+      "rank": 22,
+      "points": 1572.87
+    },
+    "Kosovo": {
+      "rank": 105,
+      "points": 1203.16
+    },
+    "Kuwait": {
+      "rank": 137,
+      "points": 1098.42
+    },
+    "Kyrgyz Republic": {
+      "rank": 101,
+      "points": 1213.58
+    },
+    "Laos": {
+      "rank": 189,
+      "points": 889.62
+    },
+    "Latvia": {
+      "rank": 138,
+      "points": 1095.98
+    },
+    "Lebanon": {
+      "rank": 117,
+      "points": 1167.64
+    },
+    "Lesotho": {
+      "rank": 149,
+      "points": 1050.83
+    },
+    "Liberia": {
+      "rank": 142,
+      "points": 1067.05
+    },
+    "Libya": {
+      "rank": 118,
+      "points": 1165.73
+    },
+    "Liechtenstein": {
+      "rank": 199,
+      "points": 835.83
+    },
+    "Lithuania": {
+      "rank": 136,
+      "points": 1100.66
+    },
+    "Luxembourg": {
+      "rank": 85,
+      "points": 1276.73
+    },
+    "Macau": {
+      "rank": 186,
+      "points": 896.62
+    },
+    "Madagascar": {
+      "rank": 104,
+      "points": 1203.66
+    },
+    "Malawi": {
+      "rank": 125,
+      "points": 1137.83
+    },
+    "Malaysia": {
+      "rank": 135,
+      "points": 1107.58
+    },
+    "Maldives": {
+      "rank": 160,
+      "points": 1003.48
+    },
+    "Mali": {
+      "rank": 50,
+      "points": 1456.74
+    },
+    "Malta": {
+      "rank": 172,
+      "points": 970.62
+    },
+    "Mauritania": {
+      "rank": 112,
+      "points": 1177.5
+    },
+    "Mauritius": {
+      "rank": 179,
+      "points": 927.94
+    },
+    "Mexico": {
+      "rank": 15,
+      "points": 1652.33
+    },
+    "Moldova": {
+      "rank": 152,
+      "points": 1033.75
+    },
+    "Mongolia": {
+      "rank": 190,
+      "points": 884.92
+    },
+    "Montenegro": {
+      "rank": 72,
+      "points": 1345.02
+    },
+    "Montserrat": {
+      "rank": 176,
+      "points": 934.46
+    },
+    "Morocco": {
+      "rank": 12,
+      "points": 1669.44
+    },
+    "Mozambique": {
+      "rank": 103,
+      "points": 1205.82
+    },
+    "Myanmar": {
+      "rank": 164,
+      "points": 988.98
+    },
+    "Namibia": {
+      "rank": 97,
+      "points": 1219.83
+    },
+    "Nepal": {
+      "rank": 175,
+      "points": 935.93
+    },
+    "Netherlands": {
+      "rank": 7,
+      "points": 1746.66
+    },
+    "New Caledonia": {
+      "rank": 158,
+      "points": 1008.92
+    },
+    "New Zealand": {
+      "rank": 107,
+      "points": 1197.68
+    },
+    "Nicaragua": {
+      "rank": 130,
+      "points": 1119.88
+    },
+    "Niger": {
+      "rank": 128,
+      "points": 1125.5
+    },
+    "Nigeria": {
+      "rank": 38,
+      "points": 1498.93
+    },
+    "North Macedonia": {
+      "rank": 71,
+      "points": 1348.63
+    },
+    "Northern Ireland": {
+      "rank": 73,
+      "points": 1341.33
+    },
+    "Norway": {
+      "rank": 46,
+      "points": 1466.48
+    },
+    "Oman": {
+      "rank": 76,
+      "points": 1326.18
+    },
+    "Pakistan": {
+      "rank": 197,
+      "points": 842.59
+    },
+    "Palestine": {
+      "rank": 95,
+      "points": 1231.25
+    },
+    "Panama": {
+      "rank": 43,
+      "points": 1482.1
+    },
+    "Papua New Guinea": {
+      "rank": 165,
+      "points": 985.32
+    },
+    "Paraguay": {
+      "rank": 58,
+      "points": 1427.11
+    },
+    "Peru": {
+      "rank": 31,
+      "points": 1515.01
+    },
+    "Philippines": {
+      "rank": 147,
+      "points": 1053.03
+    },
+    "Poland": {
+      "rank": 26,
+      "points": 1541.49
+    },
+    "Portugal": {
+      "rank": 6,
+      "points": 1747.04
+    },
+    "Puerto Rico": {
+      "rank": 156,
+      "points": 1020.22
+    },
+    "Qatar": {
+      "rank": 35,
+      "points": 1504.06
+    },
+    "Republic of Ireland": {
+      "rank": 60,
+      "points": 1403.84
+    },
+    "Romania": {
+      "rank": 47,
+      "points": 1462.35
+    },
+    "Russia": {
+      "rank": 33,
+      "points": 1506.58
+    },
+    "Rwanda": {
+      "rank": 131,
+      "points": 1114.15
+    },
+    "Samoa": {
+      "rank": 181,
+      "points": 920.54
+    },
+    "San Marino": {
+      "rank": 210,
+      "points": 739.64
+    },
+    "Sao Tome and Principe": {
+      "rank": 192,
+      "points": 878.09
+    },
+    "Saudi Arabia": {
+      "rank": 56,
+      "points": 1431.3
+    },
+    "Scotland": {
+      "rank": 39,
+      "points": 1497.18
+    },
+    "Senegal": {
+      "rank": 18,
+      "points": 1623.34
+    },
+    "Serbia": {
+      "rank": 32,
+      "points": 1514.76
+    },
+    "Seychelles": {
+      "rank": 201,
+      "points": 831.96
+    },
+    "Sierra Leone": {
+      "rank": 122,
+      "points": 1149.4
+    },
+    "Singapore": {
+      "rank": 159,
+      "points": 1008.26
+    },
+    "Slovakia": {
+      "rank": 45,
+      "points": 1467.77
+    },
+    "Slovenia": {
+      "rank": 57,
+      "points": 1429.74
+    },
+    "Solomon Islands": {
+      "rank": 133,
+      "points": 1111.02
+    },
+    "Somalia": {
+      "rank": 202,
+      "points": 829.81
+    },
+    "South Africa": {
+      "rank": 59,
+      "points": 1416.66
+    },
+    "South Sudan": {
+      "rank": 167,
+      "points": 980.02
+    },
+    "Spain": {
+      "rank": 8,
+      "points": 1729.92
+    },
+    "Sri Lanka": {
+      "rank": 205,
+      "points": 820.32
+    },
+    "St Kitts and Nevis": {
+      "rank": 146,
+      "points": 1059.53
+    },
+    "St Lucia": {
+      "rank": 168,
+      "points": 979.57
+    },
+    "St Vincent and the Grenadines": {
+      "rank": 174,
+      "points": 938.4
+    },
+    "Sudan": {
+      "rank": 121,
+      "points": 1152.29
+    },
+    "Suriname": {
+      "rank": 141,
+      "points": 1087.77
+    },
+    "Sweden": {
+      "rank": 28,
+      "points": 1522.19
+    },
+    "Switzerland": {
+      "rank": 19,
+      "points": 1617.24
+    },
+    "Syria": {
+      "rank": 93,
+      "points": 1246.68
+    },
+    "Tahiti": {
+      "rank": 161,
+      "points": 999.48
+    },
+    "Tajikistan": {
+      "rank": 102,
+      "points": 1212.41
+    },
+    "Tanzania": {
+      "rank": 114,
+      "points": 1174.99
+    },
+    "Thailand": {
+      "rank": 100,
+      "points": 1218.56
+    },
+    "The Gambia": {
+      "rank": 132,
+      "points": 1112.55
+    },
+    "Timor-Leste": {
+      "rank": 196,
+      "points": 843.4
+    },
+    "Togo": {
+      "rank": 120,
+      "points": 1158.7
+    },
+    "Tonga": {
+      "rank": 200,
+      "points": 833.12
+    },
+    "Trinidad and Tobago": {
+      "rank": 99,
+      "points": 1219.44
+    },
+    "Tunisia": {
+      "rank": 41,
+      "points": 1494.06
+    },
+    "Turkey": {
+      "rank": 42,
+      "points": 1493.38
+    },
+    "Turkmenistan": {
+      "rank": 144,
+      "points": 1065.42
+    },
+    "Turks and Caicos Islands": {
+      "rank": 206,
+      "points": 817.03
+    },
+    "US Virgin Islands": {
+      "rank": 208,
+      "points": 797.29
+    },
+    "USA": {
+      "rank": 11,
+      "points": 1676.52
+    },
+    "Uganda": {
+      "rank": 94,
+      "points": 1242.96
+    },
+    "Ukraine": {
+      "rank": 24,
+      "points": 1565.37
+    },
+    "United Arab Emirates": {
+      "rank": 69,
+      "points": 1368.84
+    },
+    "Uruguay": {
+      "rank": 14,
+      "points": 1663.44
+    },
+    "Uzbekistan": {
+      "rank": 62,
+      "points": 1397.41
+    },
+    "Vanuatu": {
+      "rank": 170,
+      "points": 972.14
+    },
+    "Venezuela": {
+      "rank": 54,
+      "points": 1442.29
+    },
+    "Vietnam": {
+      "rank": 116,
+      "points": 1168.02
+    },
+    "Wales": {
+      "rank": 29,
+      "points": 1521.4
+    },
+    "Yemen": {
+      "rank": 155,
+      "points": 1021.24
+    },
+    "Zambia": {
+      "rank": 90,
+      "points": 1258.4
+    },
+    "Zimbabwe": {
+      "rank": 129,
+      "points": 1122.54
+    }
+  },
+  "market_values": {
+    "England": 1300.0,
+    "France": 1290.0,
+    "Spain": 1150.0,
+    "Brazil": 932.0,
+    "Portugal": 841.0,
+    "Germany": 828.0,
+    "Italy": 827.0,
+    "Netherlands": 808.0,
+    "Argentina": 575.0,
+    "Turkiye": 508.2,
+    "Norway": 502.9,
+    "Sweden": 495.98,
+    "Belgium": 442.2,
+    "Morocco": 435.55,
+    "Uruguay": 419.2,
+    "Senegal": 405.9,
+    "Denmark": 381.6,
+    "Ivory Coast": 370.8,
+    "Ecuador": 349.58,
+    "Colombia": 285.1,
+    "Nigeria": 281.33,
+    "Ukraine": 274.2,
+    "Serbia": 266.7,
+    "Croatia": 258.5,
+    "Cameroon": 255.53,
+    "Greece": 254.7,
+    "Switzerland": 251.0,
+    "Algeria": 239.1,
+    "Austria": 231.9,
+    "Japan": 223.5,
+    "Russia": 220.9,
+    "Scotland": 211.45,
+    "Georgia": 199.68,
+    "Republic of Ireland": 197.8,
+    "Wales": 184.15,
+    "Hungary": 183.55,
+    "Mexico": 181.5,
+    "United States": 169.7,
+    "Ghana": 165.6,
+    "Poland": 164.35,
+    "Slovenia": 150.6,
+    "Mali": 143.35,
+    "Kosovo": 143.28,
+    "Egypt": 136.4,
+    "Democratic Republic of the Congo": 133.3,
+    "Slovakia": 130.05,
+    "Canada": 126.43,
+    "Paraguay": 122.95,
+    "Burkina Faso": 120.15,
+    "South Korea": 118.8,
+    "Czech Republic": 115.9,
+    "Romania": 95.08,
+    "Bosnia-Herzegovina": 94.1,
+    "Albania": 88.3,
+    "Northern Ireland": 86.88,
+    "Chile": 80.8,
+    "Iceland": 80.3,
+    "Israel": 79.5,
+    "The Gambia": 73.83,
+    "Venezuela": 72.28,
+    "Tunisia": 69.05,
+    "Uzbekistan": 63.95,
+    "Guinea": 61.03,
+    "Montenegro": 58.28,
+    "Angola": 52.08,
+    "Finland": 46.65,
+    "Jamaica": 45.55,
+    "South Africa": 44.45,
+    "Bulgaria": 40.75,
+    "Armenia": 40.03,
+    "United Arab Emirates": 39.88,
+    "Costa Rica": 39.05,
+    "Haiti": 38.75,
+    "North Macedonia": 36.03,
+    "Guinea-Bissau": 35.55,
+    "Luxembourg": 34.25,
+    "Iran": 34.25,
+    "Indonesia": 32.38,
+    "Togo": 31.94,
+    "Cape Verde": 31.88,
+    "Panama": 31.6,
+    "Australia": 31.48,
+    "Gabon": 30.68,
+    "Suriname": 26.63,
+    "Saudi Arabia": 25.8,
+    "Curaçao": 25.18,
+    "Mozambique": 25.03,
+    "Zambia": 23.55,
+    "Cyprus": 21.38,
+    "Azerbaijan": 20.45,
+    "Kazakhstan": 19.58,
+    "Comoros": 18.8,
+    "Equatorial Guinea": 18.4,
+    "Lithuania": 18.23,
+    "Liberia": 18.1,
+    "Qatar": 17.88,
+    "New Zealand": 16.18,
+    "Honduras": 15.55,
+    "Belarus": 15.2,
+    "Moldova": 15.0,
+    "Estonia": 14.9,
+    "Trinidad and Tobago": 14.84,
+    "Malta": 14.5,
+    "Benin": 13.65,
+    "Dominican Republic": 13.3,
+    "Bolivia": 11.3,
+    "Kenya": 11.28,
+    "Sierra Leone": 10.6,
+    "Iraq": 10.5,
+    "Zimbabwe": 10.33,
+    "Guadeloupe": 9.9,
+    "Niger": 9.83,
+    "Latvia": 9.4,
+    "Thailand": 9.08,
+    "Syria": 9.08,
+    "Jordan": 8.78,
+    "Peru": 8.6,
+    "Tajikistan": 8.43,
+    "El Salvador": 8.38,
+    "Uganda": 8.33,
+    "Bangladesh": 8.23,
+    "Madagascar": 8.13,
+    "Guatemala": 8.05,
+    "Malaysia": 7.75,
+    "Kyrgyzstan": 7.63,
+    "Bahrain": 7.2,
+    "Tanzania": 6.75,
+    "Faroe Islands": 6.53,
+    "Palestine": 6.48,
+    "Lebanon": 6.45,
+    "North Korea": 6.43,
+    "Vietnam": 6.25,
+    "Oman": 6.25,
+    "Chad": 5.73,
+    "Hong Kong": 4.44,
+    "Libya": 4.33,
+    "Burundi": 4.3,
+    "India": 4.28,
+    "Rwanda": 4.25,
+    "Kuwait": 4.2,
+    "Philippines": 4.1,
+    "Singapore": 4.0,
+    "Central African Republic": 3.8,
+    "Mauritania": 3.73,
+    "Namibia": 3.63,
+    "Andorra": 3.52,
+    "Myanmar": 3.15,
+    "Pakistan": 3.1,
+    "Martinique": 3.03,
+    "Botswana": 3.0,
+    "Nicaragua": 3.0,
+    "Sudan": 2.83,
+    "Turkmenistan": 2.48,
+    "Fiji": 2.45,
+    "Cambodia": 2.38,
+    "Republic of the Congo": 2.18,
+    "Cuba": 2.18,
+    "Chinese Taipei": 2.07,
+    "Malawi": 1.98,
+    "Yemen": 1.88,
+    "Nepal": 1.83,
+    "Gibraltar": 1.81,
+    "Mauritius": 1.8,
+    "Somalia": 1.76,
+    "Guyana": 1.58,
+    "Laos": 1.56,
+    "São Tomé and Príncipe": 1.55,
+    "Grenada": 1.53,
+    "Afghanistan": 1.32,
+    "Puerto Rico": 1.28,
+    "South Sudan": 1.2,
+    "Timor-Leste": 1.17,
+    "Sri Lanka": 1.16,
+    "Maldives": 1.1,
+    "Seychelles": 1.03,
+    "Ethiopia": 1.0,
+    "Eswatini": 0.95,
+    "San Marino": 0.935,
+    "Solomon Islands": 0.875,
+    "Bhutan": 0.81,
+    "Brunei Darussalam": 0.72,
+    "Lesotho": 0.675,
+    "Vanuatu": 0.645,
+    "Liechtenstein": 0.6,
+    "Mongolia": 0.525,
+    "Antigua and Barbuda": 0.5,
+    "Djibouti": 0.5,
+    "Saint Lucia": 0.5,
+    "Bermuda": 0.475,
+    "Belize": 0.425,
+    "Saint Vincent and the Grenadines": 0.425,
+    "Saint Kitts and Nevis": 0.4,
+    "Montserrat": 0.375,
+    "Samoa": 0.35,
+    "Bonaire": 0.35,
+    "Macau": 0.325,
+    "Sint Maarten": 0.325,
+    "Guam": 0.275,
+    "Barbados": 0.2,
+    "French Guiana": 0.125,
+    "Tahiti": 0.06,
+    "Turks and Caicos Islands": 0.05,
+    "Tonga": 0.01
+  },
+  "team_name_mapping": {
+    "USA": "United States",
+    "United States": "United States",
+    "Korea Republic": "South Korea",
+    "South Korea": "South Korea",
+    "Korea DPR": "North Korea",
+    "IR Iran": "Iran",
+    "China PR": "China",
+    "Côte d'Ivoire": "Ivory Coast",
+    "Ivory Coast": "Ivory Coast",
+    "Czechia": "Czech Republic",
+    "Czech Republic": "Czech Republic",
+    "Türkiye": "Turkey",
+    "Turkey": "Turkey",
+    "Turkiye": "Turkey",
+    "Czechoslovakia": "Czech Republic",
+    "Yugoslavia": "Serbia",
+    "Serbia and Montenegro": "Serbia",
+    "Soviet Union": "Russia",
+    "West Germany": "Germany",
+    "East Germany": "Germany",
+    "Republic of Ireland": "Ireland"
+  },
+  "constants": {
+    "initial_elo": 1500,
+    "k_factor_base": 40,
+    "home_advantage": 100
+  },
+  "predictions": {
+    "ICP_SF_1": {
+      "home_team": "New Caledonia",
+      "away_team": "Jamaica",
+      "probabilities": {
+        "away_win": 0.4902730882167816,
+        "draw": 0.2788982689380646,
+        "home_win": 0.2308286428451538
+      },
+      "features": {
+        "home_elo": 1545.7763565426005,
+        "away_elo": 1595.346372784985,
+        "elo_diff": -49.570016242384554
+      }
+    },
+    "ICP_SF_2": {
+      "home_team": "Bolivia",
+      "away_team": "Suriname",
+      "probabilities": {
+        "away_win": 0.179709792137146,
+        "draw": 0.2529489994049072,
+        "home_win": 0.5673412680625916
+      },
+      "features": {
+        "home_elo": 1635.969708455401,
+        "away_elo": 1472.6828085041082,
+        "elo_diff": 163.28689995129275
+      }
+    },
+    "UEFA_A_SF1": {
+      "home_team": "Italy",
+      "away_team": "Northern Ireland",
+      "probabilities": {
+        "away_win": 0.0886869952082634,
+        "draw": 0.17548608779907227,
+        "home_win": 0.7358269095420837
+      },
+      "features": {
+        "home_elo": 1821.1742798371788,
+        "away_elo": 1542.1624363935514,
+        "elo_diff": 279.0118434436274
+      }
+    },
+    "UEFA_A_SF2": {
+      "home_team": "Wales",
+      "away_team": "Bosnia and Herzegovina",
+      "probabilities": {
+        "away_win": 0.1770017296075821,
+        "draw": 0.24245299398899078,
+        "home_win": 0.5805453062057495
+      },
+      "features": {
+        "home_elo": 1691.4808005092682,
+        "away_elo": 1554.2165398269772,
+        "elo_diff": 137.26426068229102
+      }
+    },
+    "UEFA_B_SF1": {
+      "home_team": "Ukraine",
+      "away_team": "Sweden",
+      "probabilities": {
+        "away_win": 0.29689157009124756,
+        "draw": 0.29591232538223267,
+        "home_win": 0.4071961045265198
+      },
+      "features": {
+        "home_elo": 1777.7112140516335,
+        "away_elo": 1645.3130999094074,
+        "elo_diff": 132.39811414222618
+      }
+    },
+    "UEFA_B_SF2": {
+      "home_team": "Poland",
+      "away_team": "Albania",
+      "probabilities": {
+        "away_win": 0.1631103754043579,
+        "draw": 0.27192190289497375,
+        "home_win": 0.5649677515029907
+      },
+      "features": {
+        "home_elo": 1702.991764594241,
+        "away_elo": 1605.0668017048545,
+        "elo_diff": 97.9249628893865
+      }
+    },
+    "UEFA_C_SF1": {
+      "home_team": "TÃ¼rkiye",
+      "away_team": "Romania",
+      "probabilities": {
+        "away_win": 0.4907572567462921,
+        "draw": 0.2595241367816925,
+        "home_win": 0.24971860647201538
+      },
+      "features": {
+        "home_elo": 1500,
+        "away_elo": 1612.3339397582574,
+        "elo_diff": -112.33393975825743
+      }
+    },
+    "UEFA_C_SF2": {
+      "home_team": "Slovakia",
+      "away_team": "Kosovo",
+      "probabilities": {
+        "away_win": 0.3240084946155548,
+        "draw": 0.2765181064605713,
+        "home_win": 0.3994733989238739
+      },
+      "features": {
+        "home_elo": 1656.4757591400928,
+        "away_elo": 1654.1176324928756,
+        "elo_diff": 2.3581266472172047
+      }
+    },
+    "UEFA_D_SF1": {
+      "home_team": "Denmark",
+      "away_team": "North Macedonia",
+      "probabilities": {
+        "away_win": 0.10740319639444351,
+        "draw": 0.21096651256084442,
+        "home_win": 0.6816303133964539
+      },
+      "features": {
+        "home_elo": 1775.0497392255072,
+        "away_elo": 1589.4786405041125,
+        "elo_diff": 185.57109872139472
+      }
+    },
+    "UEFA_D_SF2": {
+      "home_team": "Czechia",
+      "away_team": "Republic of Ireland",
+      "probabilities": {
+        "away_win": 0.32877179980278015,
+        "draw": 0.3178730905056,
+        "home_win": 0.35335516929626465
+      },
+      "features": {
+        "home_elo": 1678.9545028634745,
+        "away_elo": 1634.83581775306,
+        "elo_diff": 44.11868511041462
+      }
+    },
+    "1": {
+      "home_team": "Mexico",
+      "away_team": "South Africa",
+      "probabilities": {
+        "away_win": 0.0632447600364685,
+        "draw": 0.18084000051021576,
+        "home_win": 0.7559152245521545
+      },
+      "features": {
+        "home_elo": 1802.0737728229683,
+        "away_elo": 1619.1969064602295,
+        "elo_diff": 282.87686636273884
+      }
+    },
+    "4": {
+      "home_team": "USA",
+      "away_team": "Paraguay",
+      "probabilities": {
+        "away_win": 0.26354530453681946,
+        "draw": 0.28640225529670715,
+        "home_win": 0.4500524699687958
+      },
+      "features": {
+        "home_elo": 1726.2611124247205,
+        "away_elo": 1785.7535356185485,
+        "elo_diff": 40.50757680617198
+      }
+    },
+    "5": {
+      "home_team": "Haiti",
+      "away_team": "Scotland",
+      "probabilities": {
+        "away_win": 0.5342155694961548,
+        "draw": 0.2609681189060211,
+        "home_win": 0.2048163115978241
+      },
+      "features": {
+        "home_elo": 1596.8547155401434,
+        "away_elo": 1714.651972341584,
+        "elo_diff": -117.79725680144065
+      }
+    },
+    "7": {
+      "home_team": "Brazil",
+      "away_team": "Morocco",
+      "probabilities": {
+        "away_win": 0.2115989327430725,
+        "draw": 0.30008983612060547,
+        "home_win": 0.48831117153167725
+      },
+      "features": {
+        "home_elo": 1911.6655179367424,
+        "away_elo": 1819.2893451173743,
+        "elo_diff": 92.3761728193681
+      }
+    },
+    "8": {
+      "home_team": "Qatar",
+      "away_team": "Switzerland",
+      "probabilities": {
+        "away_win": 0.6662446856498718,
+        "draw": 0.2008717954158783,
+        "home_win": 0.13288351893424988
+      },
+      "features": {
+        "home_elo": 1565.26592205262,
+        "away_elo": 1815.060859938863,
+        "elo_diff": -249.7949378862429
+      }
+    },
+    "9": {
+      "home_team": "Ivory Coast",
+      "away_team": "Ecuador",
+      "probabilities": {
+        "away_win": 0.48583608865737915,
+        "draw": 0.2726272940635681,
+        "home_win": 0.24153664708137512
+      },
+      "features": {
+        "home_elo": 1685.8754904234809,
+        "away_elo": 1863.505624781752,
+        "elo_diff": -177.6301343582711
+      }
+    },
+    "10": {
+      "home_team": "Germany",
+      "away_team": "CuraÃ§ao",
+      "probabilities": {
+        "away_win": 0.04704250767827034,
+        "draw": 0.0833701640367508,
+        "home_win": 0.8695873022079468
+      },
+      "features": {
+        "home_elo": 1854.59385622811,
+        "away_elo": 1500,
+        "elo_diff": 354.5938562281101
+      }
+    },
+    "11": {
+      "home_team": "Netherlands",
+      "away_team": "Japan",
+      "probabilities": {
+        "away_win": 0.27084216475486755,
+        "draw": 0.29522281885147095,
+        "home_win": 0.4339350163936615
+      },
+      "features": {
+        "home_elo": 1870.8628948736157,
+        "away_elo": 1826.1929694900348,
+        "elo_diff": 44.6699253835809
+      }
+    },
+    "13": {
+      "home_team": "Saudi Arabia",
+      "away_team": "Uruguay",
+      "probabilities": {
+        "away_win": 0.6747145056724548,
+        "draw": 0.17922940850257874,
+        "home_win": 0.14605613052845
+      },
+      "features": {
+        "home_elo": 1641.389503605471,
+        "away_elo": 1843.0741077166936,
+        "elo_diff": -201.6846041112226
+      }
+    },
+    "14": {
+      "home_team": "Spain",
+      "away_team": "Cape Verde",
+      "probabilities": {
+        "away_win": 0.05596962943673134,
+        "draw": 0.15712332725524902,
+        "home_win": 0.7869070768356323
+      },
+      "features": {
+        "home_elo": 2021.3156230636255,
+        "away_elo": 1628.0065988457177,
+        "elo_diff": 393.3090242179078
+      }
+    },
+    "15": {
+      "home_team": "Iran",
+      "away_team": "New Zealand",
+      "probabilities": {
+        "away_win": 0.17186081409454346,
+        "draw": 0.28061962127685547,
+        "home_win": 0.5475196242332458
+      },
+      "features": {
+        "home_elo": 1796.4984366218523,
+        "away_elo": 1660.78073945789,
+        "elo_diff": 135.71769716396238
+      }
+    },
+    "16": {
+      "home_team": "Belgium",
+      "away_team": "Egypt",
+      "probabilities": {
+        "away_win": 0.19835110008716583,
+        "draw": 0.25645557045936584,
+        "home_win": 0.5451933145523071
+      },
+      "features": {
+        "home_elo": 1829.7660672862592,
+        "away_elo": 1700.695176541588,
+        "elo_diff": 129.07089074467126
+      }
+    },
+    "17": {
+      "home_team": "France",
+      "away_team": "Senegal",
+      "probabilities": {
+        "away_win": 0.166920468211174,
+        "draw": 0.2638934254646301,
+        "home_win": 0.5691860914230347
+      },
+      "features": {
+        "home_elo": 1958.0054712126218,
+        "away_elo": 1791.1897503914888,
+        "elo_diff": 166.81572082113303
+      }
+    },
+    "19": {
+      "home_team": "Argentina",
+      "away_team": "Algeria",
+      "probabilities": {
+        "away_win": 0.0695173591375351,
+        "draw": 0.2179805040359497,
+        "home_win": 0.712502121925354
+      },
+      "features": {
+        "home_elo": 2006.5436596516029,
+        "away_elo": 1739.1358635493687,
+        "elo_diff": 267.4077961022342
+      }
+    },
+    "20": {
+      "home_team": "Austria",
+      "away_team": "Jordan",
+      "probabilities": {
+        "away_win": 0.17402058839797974,
+        "draw": 0.266248494386673,
+        "home_win": 0.5597309470176697
+      },
+      "features": {
+        "home_elo": 1738.5428262112268,
+        "away_elo": 1669.6647780444584,
+        "elo_diff": 68.8780481667684
+      }
+    },
+    "21": {
+      "home_team": "Ghana",
+      "away_team": "Panama",
+      "probabilities": {
+        "away_win": 0.43696698546409607,
+        "draw": 0.28472650051116943,
+        "home_win": 0.2783065438270569
+      },
+      "features": {
+        "home_elo": 1589.516742988225,
+        "away_elo": 1731.210926434765,
+        "elo_diff": -141.69418344654014
+      }
+    },
+    "22": {
+      "home_team": "England",
+      "away_team": "Croatia",
+      "probabilities": {
+        "away_win": 0.1888587474822998,
+        "draw": 0.2852573096752167,
+        "home_win": 0.5258839130401611
+      },
+      "features": {
+        "home_elo": 1923.998401039401,
+        "away_elo": 1845.17440839291,
+        "elo_diff": 78.82399264649098
+      }
+    },
+    "24": {
+      "home_team": "Uzbekistan",
+      "away_team": "Colombia",
+      "probabilities": {
+        "away_win": 0.5275588631629944,
+        "draw": 0.29258066415786743,
+        "home_win": 0.17986047267913818
+      },
+      "features": {
+        "home_elo": 1731.7203048706879,
+        "away_elo": 1895.6089343455637,
+        "elo_diff": -163.88862947487587
+      }
+    },
+    "27": {
+      "home_team": "Canada",
+      "away_team": "Qatar",
+      "probabilities": {
+        "away_win": 0.08084768056869507,
+        "draw": 0.17110522091388702,
+        "home_win": 0.7480470538139343
+      },
+      "features": {
+        "home_elo": 1768.5033446595783,
+        "away_elo": 1565.26592205262,
+        "elo_diff": 303.23742260695826
+      }
+    },
+    "28": {
+      "home_team": "Mexico",
+      "away_team": "South Korea",
+      "probabilities": {
+        "away_win": 0.20626257359981537,
+        "draw": 0.28203848004341125,
+        "home_win": 0.5116989612579346
+      },
+      "features": {
+        "home_elo": 1802.0737728229683,
+        "away_elo": 1790.5124849052318,
+        "elo_diff": 111.56128791773654
+      }
+    },
+    "29": {
+      "home_team": "Brazil",
+      "away_team": "Haiti",
+      "probabilities": {
+        "away_win": 0.06207422539591789,
+        "draw": 0.173483207821846,
+        "home_win": 0.7644426226615906
+      },
+      "features": {
+        "home_elo": 1911.6655179367424,
+        "away_elo": 1596.8547155401434,
+        "elo_diff": 314.810802396599
+      }
+    },
+    "30": {
+      "home_team": "Scotland",
+      "away_team": "Morocco",
+      "probabilities": {
+        "away_win": 0.49308833479881287,
+        "draw": 0.2873004972934723,
+        "home_win": 0.21961121261119843
+      },
+      "features": {
+        "home_elo": 1714.651972341584,
+        "away_elo": 1819.2893451173743,
+        "elo_diff": -104.63737277579025
+      }
+    },
+    "32": {
+      "home_team": "USA",
+      "away_team": "Australia",
+      "probabilities": {
+        "away_win": 0.24081046879291534,
+        "draw": 0.28751254081726074,
+        "home_win": 0.47167691588401794
+      },
+      "features": {
+        "home_elo": 1726.2611124247205,
+        "away_elo": 1781.6252130999187,
+        "elo_diff": 44.63589932480181
+      }
+    },
+    "33": {
+      "home_team": "Germany",
+      "away_team": "Ivory Coast",
+      "probabilities": {
+        "away_win": 0.1462622433900833,
+        "draw": 0.25982528924942017,
+        "home_win": 0.5939124822616577
+      },
+      "features": {
+        "home_elo": 1854.59385622811,
+        "away_elo": 1685.8754904234809,
+        "elo_diff": 168.71836580462923
+      }
+    },
+    "34": {
+      "home_team": "Ecuador",
+      "away_team": "CuraÃ§ao",
+      "probabilities": {
+        "away_win": 0.04933137074112892,
+        "draw": 0.09492664784193039,
+        "home_win": 0.8557420372962952
+      },
+      "features": {
+        "home_elo": 1863.505624781752,
+        "away_elo": 1500,
+        "elo_diff": 363.505624781752
+      }
+    },
+    "36": {
+      "home_team": "Tunisia",
+      "away_team": "Japan",
+      "probabilities": {
+        "away_win": 0.5301299095153809,
+        "draw": 0.2585044503211975,
+        "home_win": 0.21136562526226044
+      },
+      "features": {
+        "home_elo": 1698.9723334137952,
+        "away_elo": 1826.1929694900348,
+        "elo_diff": -127.22063607623954
+      }
+    },
+    "37": {
+      "home_team": "Uruguay",
+      "away_team": "Cape Verde",
+      "probabilities": {
+        "away_win": 0.090361088514328,
+        "draw": 0.23070970177650452,
+        "home_win": 0.6789292097091675
+      },
+      "features": {
+        "home_elo": 1843.0741077166936,
+        "away_elo": 1628.0065988457177,
+        "elo_diff": 215.06750887097587
+      }
+    },
+    "38": {
+      "home_team": "Spain",
+      "away_team": "Saudi Arabia",
+      "probabilities": {
+        "away_win": 0.06345601379871368,
+        "draw": 0.15362431108951569,
+        "home_win": 0.782919704914093
+      },
+      "features": {
+        "home_elo": 2021.3156230636255,
+        "away_elo": 1641.389503605471,
+        "elo_diff": 379.9261194581545
+      }
+    },
+    "39": {
+      "home_team": "Belgium",
+      "away_team": "Iran",
+      "probabilities": {
+        "away_win": 0.28727012872695923,
+        "draw": 0.281131774187088,
+        "home_win": 0.43159809708595276
+      },
+      "features": {
+        "home_elo": 1829.7660672862592,
+        "away_elo": 1796.4984366218523,
+        "elo_diff": 33.26763066440685
+      }
+    },
+    "40": {
+      "home_team": "New Zealand",
+      "away_team": "Egypt",
+      "probabilities": {
+        "away_win": 0.48981478810310364,
+        "draw": 0.2761983573436737,
+        "home_win": 0.23398692905902863
+      },
+      "features": {
+        "home_elo": 1660.78073945789,
+        "away_elo": 1700.695176541588,
+        "elo_diff": -39.914437083697976
+      }
+    },
+    "41": {
+      "home_team": "Norway",
+      "away_team": "Senegal",
+      "probabilities": {
+        "away_win": 0.3587307035923004,
+        "draw": 0.2957439720630646,
+        "home_win": 0.3455252945423126
+      },
+      "features": {
+        "home_elo": 1765.1086312688142,
+        "away_elo": 1791.1897503914888,
+        "elo_diff": -26.081119122674636
+      }
+    },
+    "43": {
+      "home_team": "Argentina",
+      "away_team": "Austria",
+      "probabilities": {
+        "away_win": 0.08561420440673828,
+        "draw": 0.2253076285123825,
+        "home_win": 0.6890782117843628
+      },
+      "features": {
+        "home_elo": 2006.5436596516029,
+        "away_elo": 1738.5428262112268,
+        "elo_diff": 268.000833440376
+      }
+    },
+    "44": {
+      "home_team": "Jordan",
+      "away_team": "Algeria",
+      "probabilities": {
+        "away_win": 0.4627534747123718,
+        "draw": 0.2877251207828522,
+        "home_win": 0.2495214194059372
+      },
+      "features": {
+        "home_elo": 1669.6647780444584,
+        "away_elo": 1739.1358635493687,
+        "elo_diff": -69.4710855049102
+      }
+    },
+    "45": {
+      "home_team": "England",
+      "away_team": "Ghana",
+      "probabilities": {
+        "away_win": 0.0578918419778347,
+        "draw": 0.1427466720342636,
+        "home_win": 0.7993614673614502
+      },
+      "features": {
+        "home_elo": 1923.998401039401,
+        "away_elo": 1589.516742988225,
+        "elo_diff": 334.48165805117605
+      }
+    },
+    "46": {
+      "home_team": "Panama",
+      "away_team": "Croatia",
+      "probabilities": {
+        "away_win": 0.4941074848175049,
+        "draw": 0.28373223543167114,
+        "home_win": 0.2221602499485016
+      },
+      "features": {
+        "home_elo": 1731.210926434765,
+        "away_elo": 1845.17440839291,
+        "elo_diff": -113.96348195814494
+      }
+    },
+    "47": {
+      "home_team": "Portugal",
+      "away_team": "Uzbekistan",
+      "probabilities": {
+        "away_win": 0.12908075749874115,
+        "draw": 0.2526406943798065,
+        "home_win": 0.6182785630226135
+      },
+      "features": {
+        "home_elo": 1882.996589122425,
+        "away_elo": 1731.7203048706879,
+        "elo_diff": 151.27628425173702
+      }
+    },
+    "49": {
+      "home_team": "Scotland",
+      "away_team": "Brazil",
+      "probabilities": {
+        "away_win": 0.664402961730957,
+        "draw": 0.19361884891986847,
+        "home_win": 0.14197823405265808
+      },
+      "features": {
+        "home_elo": 1714.651972341584,
+        "away_elo": 1911.6655179367424,
+        "elo_diff": -197.01354559515835
+      }
+    },
+    "50": {
+      "home_team": "Morocco",
+      "away_team": "Haiti",
+      "probabilities": {
+        "away_win": 0.07337690144777298,
+        "draw": 0.19393596053123474,
+        "home_win": 0.7326871156692505
+      },
+      "features": {
+        "home_elo": 1819.2893451173743,
+        "away_elo": 1596.8547155401434,
+        "elo_diff": 222.4346295772309
+      }
+    },
+    "51": {
+      "home_team": "Switzerland",
+      "away_team": "Canada",
+      "probabilities": {
+        "away_win": 0.23507675528526306,
+        "draw": 0.29171180725097656,
+        "home_win": 0.473211407661438
+      },
+      "features": {
+        "home_elo": 1815.060859938863,
+        "away_elo": 1768.5033446595783,
+        "elo_diff": 46.557515279284644
+      }
+    },
+    "53": {
+      "home_team": "South Africa",
+      "away_team": "South Korea",
+      "probabilities": {
+        "away_win": 0.5209132432937622,
+        "draw": 0.2423289567232132,
+        "home_win": 0.23675775527954102
+      },
+      "features": {
+        "home_elo": 1619.1969064602295,
+        "away_elo": 1790.5124849052318,
+        "elo_diff": -171.3155784450023
+      }
+    },
+    "55": {
+      "home_team": "Paraguay",
+      "away_team": "Australia",
+      "probabilities": {
+        "away_win": 0.3441636562347412,
+        "draw": 0.3034900426864624,
+        "home_win": 0.3523463308811188
+      },
+      "features": {
+        "home_elo": 1785.7535356185485,
+        "away_elo": 1781.6252130999187,
+        "elo_diff": 4.12832251862983
+      }
+    },
+    "57": {
+      "home_team": "Ecuador",
+      "away_team": "Germany",
+      "probabilities": {
+        "away_win": 0.4327729642391205,
+        "draw": 0.29341405630111694,
+        "home_win": 0.27381300926208496
+      },
+      "features": {
+        "home_elo": 1863.505624781752,
+        "away_elo": 1854.59385622811,
+        "elo_diff": 8.911768553641878
+      }
+    },
+    "58": {
+      "home_team": "CuraÃ§ao",
+      "away_team": "Ivory Coast",
+      "probabilities": {
+        "away_win": 0.5739383697509766,
+        "draw": 0.23388026654720306,
+        "home_win": 0.19218139350414276
+      },
+      "features": {
+        "home_elo": 1500,
+        "away_elo": 1685.8754904234809,
+        "elo_diff": -185.87549042348087
+      }
+    },
+    "60": {
+      "home_team": "Tunisia",
+      "away_team": "Netherlands",
+      "probabilities": {
+        "away_win": 0.5954435467720032,
+        "draw": 0.22737441956996918,
+        "home_win": 0.17718203365802765
+      },
+      "features": {
+        "home_elo": 1698.9723334137952,
+        "away_elo": 1870.8628948736157,
+        "elo_diff": -171.89056145982045
+      }
+    },
+    "61": {
+      "home_team": "Cape Verde",
+      "away_team": "Saudi Arabia",
+      "probabilities": {
+        "away_win": 0.33290693163871765,
+        "draw": 0.2963833212852478,
+        "home_win": 0.37070971727371216
+      },
+      "features": {
+        "home_elo": 1628.0065988457177,
+        "away_elo": 1641.389503605471,
+        "elo_diff": -13.382904759753274
+      }
+    },
+    "62": {
+      "home_team": "Uruguay",
+      "away_team": "Spain",
+      "probabilities": {
+        "away_win": 0.5905335545539856,
+        "draw": 0.24369211494922638,
+        "home_win": 0.16577428579330444
+      },
+      "features": {
+        "home_elo": 1843.0741077166936,
+        "away_elo": 2021.3156230636255,
+        "elo_diff": -178.24151534693192
+      }
+    },
+    "63": {
+      "home_team": "New Zealand",
+      "away_team": "Belgium",
+      "probabilities": {
+        "away_win": 0.5989453196525574,
+        "draw": 0.23340797424316406,
+        "home_win": 0.16764670610427856
+      },
+      "features": {
+        "home_elo": 1660.78073945789,
+        "away_elo": 1829.7660672862592,
+        "elo_diff": -168.98532782836924
+      }
+    },
+    "64": {
+      "home_team": "Egypt",
+      "away_team": "Iran",
+      "probabilities": {
+        "away_win": 0.40697675943374634,
+        "draw": 0.2783573865890503,
+        "home_win": 0.314665824174881
+      },
+      "features": {
+        "home_elo": 1700.695176541588,
+        "away_elo": 1796.4984366218523,
+        "elo_diff": -95.80326008026441
+      }
+    },
+    "66": {
+      "home_team": "Norway",
+      "away_team": "France",
+      "probabilities": {
+        "away_win": 0.6781339645385742,
+        "draw": 0.20094545185565948,
+        "home_win": 0.12092053890228271
+      },
+      "features": {
+        "home_elo": 1765.1086312688142,
+        "away_elo": 1958.0054712126218,
+        "elo_diff": -192.89683994380766
+      }
+    },
+    "67": {
+      "home_team": "Jordan",
+      "away_team": "Argentina",
+      "probabilities": {
+        "away_win": 0.8070464730262756,
+        "draw": 0.11724760383367538,
+        "home_win": 0.07570589333772659
+      },
+      "features": {
+        "home_elo": 1669.6647780444584,
+        "away_elo": 2006.5436596516029,
+        "elo_diff": -336.8788816071444
+      }
+    },
+    "68": {
+      "home_team": "Algeria",
+      "away_team": "Austria",
+      "probabilities": {
+        "away_win": 0.3620530068874359,
+        "draw": 0.27564799785614014,
+        "home_win": 0.36229899525642395
+      },
+      "features": {
+        "home_elo": 1739.1358635493687,
+        "away_elo": 1738.5428262112268,
+        "elo_diff": 0.5930373381418121
+      }
+    },
+    "69": {
+      "home_team": "Panama",
+      "away_team": "England",
+      "probabilities": {
+        "away_win": 0.6962732672691345,
+        "draw": 0.18538914620876312,
+        "home_win": 0.11833756417036057
+      },
+      "features": {
+        "home_elo": 1731.210926434765,
+        "away_elo": 1923.998401039401,
+        "elo_diff": -192.78747460463592
+      }
+    },
+    "70": {
+      "home_team": "Croatia",
+      "away_team": "Ghana",
+      "probabilities": {
+        "away_win": 0.08556438982486725,
+        "draw": 0.1890992522239685,
+        "home_win": 0.7253363728523254
+      },
+      "features": {
+        "home_elo": 1845.17440839291,
+        "away_elo": 1589.516742988225,
+        "elo_diff": 255.65766540468508
+      }
+    },
+    "71": {
+      "home_team": "Colombia",
+      "away_team": "Portugal",
+      "probabilities": {
+        "away_win": 0.3732576370239258,
+        "draw": 0.36142611503601074,
+        "home_win": 0.2653162479400635
+      },
+      "features": {
+        "home_elo": 1895.6089343455637,
+        "away_elo": 1882.996589122425,
+        "elo_diff": 12.612345223138846
+      }
+    }
+  },
+  "feature_cols": [
+    "elo_diff",
+    "elo_closeness",
+    "home_elo_before",
+    "away_elo_before",
+    "market_value_diff",
+    "fifa_rank_diff",
+    "fifa_points_diff",
+    "home_goal_diff_avg_20",
+    "away_goal_diff_avg_20",
+    "home_goals_conceded_avg_10",
+    "away_goals_conceded_avg_10",
+    "tournament_weight",
+    "is_neutral",
+    "away_matches_played",
+    "days_since_away_last_match",
+    "combined_defensive_strength",
+    "low_scoring_indicator"
+  ]
+}
